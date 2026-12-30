@@ -1,0 +1,1652 @@
+{
+  "metadata": {
+    "document": "PY32F071-E Datasheet",
+    "version": "V1.4",
+    "table": "Table 3-2 Pin definitions",
+    "source_pages": "30-44 of 79",
+    "is_partial": false,
+    "completeness_note": "Complete table: all 64 pins for LQFP64 R1/QFN64 R1, 48 for LQFP48 C1/QFN48 C1, 32 for QFN32 K3, and 24 for QFN24 E1.",
+    "packages": [
+      "LQFP64 R1",
+      "QFN64 R1",
+      "LQFP48 C1",
+      "QFN48 C1",
+      "QFN32 K3",
+      "QFN24 E1"
+    ],
+    "normalization_notes": [
+      "Superscript '2' in I\u00b2C and I\u00b2S is normalized to ASCII 'I2C' and 'I2S' for reliable search and code generation.",
+      "Subscripted power/ground names (V_SSA, V_CCA, V_SS, V_CC) are normalized to ASCII ('VSSA', 'VCCA', 'VSS', 'VCC').",
+      "Rows split across page boundaries (PC1, PA1, PA6, PB0, PB10, PB13, PC7, PA9, PA12, PA15, PB4, PB9) have been merged into single records.",
+      "Unpopulated package pins and '-' function entries are represented as null and empty arrays [], respectively."
+    ],
+    "footnotes": {
+      "(1)": "Configured by option bytes to choose PF2 or NRST.",
+      "(2)": "After reset, PA13 and PA14 are configured as SWDIO and SWCLK AF functions, the former has an internal pull-up resistor and the latter has an internal pull-down resistor activated.",
+      "(3)": "PF8-BOOT0 defaults to digital input mode and pull-down is enabled."
+    }
+  },
+  "pins": [
+    {
+      "name": "PF9",
+      "packages": {
+        "LQFP64 R1": 1,
+        "QFN64 R1": 1,
+        "LQFP48 C1": 1,
+        "QFN48 C1": 1,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [],
+      "additional_functions": [],
+      "description": null
+    },
+    {
+      "name": "PC13",
+      "packages": {
+        "LQFP64 R1": 2,
+        "QFN64 R1": 2,
+        "LQFP48 C1": 2,
+        "QFN48 C1": 2,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "SPI1_SCK/I2S1_CK",
+        "TIM1_BKIN"
+      ],
+      "additional_functions": [],
+      "description": null
+    },
+    {
+      "name": "PC14",
+      "packages": {
+        "LQFP64 R1": 3,
+        "QFN64 R1": 3,
+        "LQFP48 C1": 3,
+        "QFN48 C1": 3,
+        "QFN32 K3": 1,
+        "QFN24 E1": 1
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "TIM1_BKIN2"
+      ],
+      "additional_functions": [
+        "OSC32_IN"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC15",
+      "packages": {
+        "LQFP64 R1": 4,
+        "QFN64 R1": 4,
+        "LQFP48 C1": 4,
+        "QFN48 C1": 4,
+        "QFN32 K3": 2,
+        "QFN24 E1": 2
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "TIM15_BKIN"
+      ],
+      "additional_functions": [
+        "OSC32_OUT"
+      ],
+      "description": null
+    },
+    {
+      "name": "PF0-OSC_IN",
+      "packages": {
+        "LQFP64 R1": 5,
+        "QFN64 R1": 5,
+        "LQFP48 C1": 5,
+        "QFN48 C1": 5,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "CTC_SYNC",
+        "USART2_TX",
+        "TIM1_BKIN",
+        "TIM14_CH1"
+      ],
+      "additional_functions": [
+        "OSC_IN"
+      ],
+      "description": null
+    },
+    {
+      "name": "PF1-OSC_OUT",
+      "packages": {
+        "LQFP64 R1": 6,
+        "QFN64 R1": 6,
+        "LQFP48 C1": 6,
+        "QFN48 C1": 6,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "USART2_RX",
+        "TIM1_CH1N",
+        "TIM15_CH1N"
+      ],
+      "additional_functions": [
+        "OSC_OUT"
+      ],
+      "description": null
+    },
+    {
+      "name": "PF2-NRST",
+      "packages": {
+        "LQFP64 R1": 7,
+        "QFN64 R1": 7,
+        "LQFP48 C1": 7,
+        "QFN48 C1": 7,
+        "QFN32 K3": 3,
+        "QFN24 E1": 3
+      },
+      "port_type": "I/O",
+      "port_structure": "NRST",
+      "notes": "(1)",
+      "alternate_functions": [
+        "TIM1_CH2",
+        "EVENTOUT",
+        "MCO"
+      ],
+      "additional_functions": [],
+      "description": null
+    },
+    {
+      "name": "PC0",
+      "packages": {
+        "LQFP64 R1": 8,
+        "QFN64 R1": 8,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI1_MISO/I2S1_MCK",
+        "USART2_CTS",
+        "USART3_RTS"
+      ],
+      "additional_functions": [
+        "ADC_IN10",
+        "COMP1_INN15",
+        "COMP2_INN0",
+        "SEG27"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC1",
+      "packages": {
+        "LQFP64 R1": 9,
+        "QFN64 R1": 9,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI1_MOSI/I2S1_SD",
+        "USART2_RTS",
+        "USART3_CTS",
+        "TIM15_CH1"
+      ],
+      "additional_functions": [
+        "ADC_IN11",
+        "COMP1_INP1",
+        "COMP2_INN1",
+        "SEG26"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC2",
+      "packages": {
+        "LQFP64 R1": 10,
+        "QFN64 R1": 10,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI2_MISO/I2S2_MCK",
+        "USART3_TX",
+        "USART3_RX",
+        "TIM15_CH2"
+      ],
+      "additional_functions": [
+        "ADC_IN12",
+        "COMP1_INP2",
+        "COMP2_INN2",
+        "SEG25"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC3",
+      "packages": {
+        "LQFP64 R1": 11,
+        "QFN64 R1": 11,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI2_MOSI/I2S2_SD",
+        "USART3_RX",
+        "USART3_TX"
+      ],
+      "additional_functions": [
+        "ADC_IN13",
+        "COMP1_INP3",
+        "COMP2_INN3",
+        "SEG24"
+      ],
+      "description": null
+    },
+    {
+      "name": "VSSA",
+      "packages": {
+        "LQFP64 R1": 12,
+        "QFN64 R1": 12,
+        "LQFP48 C1": 8,
+        "QFN48 C1": 8,
+        "QFN32 K3": 4,
+        "QFN24 E1": 4
+      },
+      "port_type": "G",
+      "port_structure": null,
+      "notes": null,
+      "alternate_functions": [],
+      "additional_functions": [],
+      "description": "Ground"
+    },
+    {
+      "name": "VCCA",
+      "packages": {
+        "LQFP64 R1": 13,
+        "QFN64 R1": 13,
+        "LQFP48 C1": 9,
+        "QFN48 C1": 9,
+        "QFN32 K3": 5,
+        "QFN24 E1": 5
+      },
+      "port_type": "S",
+      "port_structure": null,
+      "notes": null,
+      "alternate_functions": [],
+      "additional_functions": [],
+      "description": "Analog power supply"
+    },
+    {
+      "name": "PA0",
+      "packages": {
+        "LQFP64 R1": 14,
+        "QFN64 R1": 14,
+        "LQFP48 C1": 10,
+        "QFN48 C1": 10,
+        "QFN32 K3": 6,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "USART2_CTS",
+        "TIM2_CH1_ETR",
+        "USART4_TX",
+        "COMP1_OUT",
+        "SPI2_SCK/I2S2_CK"
+      ],
+      "additional_functions": [
+        "ADC_IN0",
+        "COMP1_INP4",
+        "COMP1_INN0",
+        "COMP2_INP0",
+        "COMP2_INN4",
+        "SEG23"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA1",
+      "packages": {
+        "LQFP64 R1": 15,
+        "QFN64 R1": 15,
+        "LQFP48 C1": 11,
+        "QFN48 C1": 11,
+        "QFN32 K3": 7,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "USART2_RTS",
+        "TIM2_CH2",
+        "USART4_RX",
+        "TIM15_CH1N",
+        "I2C1_SMBA",
+        "SPI1_SCK/I2S1_CK",
+        "SPI2_MOSI/I2S2_SD"
+      ],
+      "additional_functions": [
+        "ADC_IN1",
+        "COMP1_INP5",
+        "COMP1_INN1",
+        "COMP2_INP1",
+        "COMP2_INN5",
+        "SEG22"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA2",
+      "packages": {
+        "LQFP64 R1": 16,
+        "QFN64 R1": 16,
+        "LQFP48 C1": 12,
+        "QFN48 C1": 12,
+        "QFN32 K3": 8,
+        "QFN24 E1": 6
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "TIM15_CH1",
+        "USART2_TX",
+        "TIM2_CH3",
+        "COMP2_OUT",
+        "SPI1_MOSI/I2S1_SD",
+        "SPI2_MISO/I2S2_MCK"
+      ],
+      "additional_functions": [
+        "ADC_IN2",
+        "COMP1_INP6",
+        "COMP1_INN2",
+        "COMP2_INP2",
+        "SEG21"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA3",
+      "packages": {
+        "LQFP64 R1": 17,
+        "QFN64 R1": 17,
+        "LQFP48 C1": 13,
+        "QFN48 C1": 13,
+        "QFN32 K3": 9,
+        "QFN24 E1": 7
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "TIM15_CH2",
+        "USART2_RX",
+        "TIM2_CH4",
+        "SPI2_MISO/I2S2_MCK",
+        "SPI2_NSS/I2S2_WS"
+      ],
+      "additional_functions": [
+        "ADC_IN3",
+        "COMP1_INP7",
+        "COMP1_INN3",
+        "COMP2_INP3",
+        "SEG20"
+      ],
+      "description": null
+    },
+    {
+      "name": "PF3",
+      "packages": {
+        "LQFP64 R1": 18,
+        "QFN64 R1": 18,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "I2C1_SCL",
+        "I2C2_SCL"
+      ],
+      "additional_functions": [],
+      "description": null
+    },
+    {
+      "name": "PF4",
+      "packages": {
+        "LQFP64 R1": 19,
+        "QFN64 R1": 19,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "I2C1_SDA",
+        "I2C2_SDA"
+      ],
+      "additional_functions": [],
+      "description": null
+    },
+    {
+      "name": "PA4",
+      "packages": {
+        "LQFP64 R1": 20,
+        "QFN64 R1": 20,
+        "LQFP48 C1": 14,
+        "QFN48 C1": 14,
+        "QFN32 K3": 10,
+        "QFN24 E1": 8
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI1_NSS/I2S1_WS",
+        "USART2_CK",
+        "TIM14_CH1",
+        "SPI2_MOSI/I2S2_SD",
+        "USART2_TX",
+        "PVD_OUT"
+      ],
+      "additional_functions": [
+        "ADC_IN4",
+        "DAC1_OUT",
+        "COMP1_INP8",
+        "COMP1_INN4",
+        "COMP2_INP4",
+        "SEG19"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA5",
+      "packages": {
+        "LQFP64 R1": 21,
+        "QFN64 R1": 21,
+        "LQFP48 C1": 15,
+        "QFN48 C1": 15,
+        "QFN32 K3": 11,
+        "QFN24 E1": 9
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI1_SCK/I2S1_CK",
+        "TIM2_CH1_ETR",
+        "USART3_TX"
+      ],
+      "additional_functions": [
+        "ADC_IN5",
+        "DAC2_OUT",
+        "COMP1_INP9",
+        "COMP1_INN5",
+        "COMP2_INP5",
+        "COMP3_INP0",
+        "COMP3_INN0",
+        "SEG18",
+        "OPA2_OUT"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA6",
+      "packages": {
+        "LQFP64 R1": 22,
+        "QFN64 R1": 22,
+        "LQFP48 C1": 16,
+        "QFN48 C1": 16,
+        "QFN32 K3": 12,
+        "QFN24 E1": 10
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI1_MISO/I2S1_MCK",
+        "TIM3_CH1",
+        "TIM1_BKIN",
+        "USART3_CTS",
+        "TIM16_CH1",
+        "COMP1_OUT"
+      ],
+      "additional_functions": [
+        "ADC_IN6",
+        "COMP1_INP10",
+        "COMP1_INN6",
+        "OPA2_INN",
+        "SEG17"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA7",
+      "packages": {
+        "LQFP64 R1": 23,
+        "QFN64 R1": 23,
+        "LQFP48 C1": 17,
+        "QFN48 C1": 17,
+        "QFN32 K3": 13,
+        "QFN24 E1": 11
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI1_MOSI/I2S1_SD",
+        "TIM3_CH2",
+        "TIM1_CH1N",
+        "TIM14_CH1",
+        "TIM17_CH1",
+        "COMP2_OUT"
+      ],
+      "additional_functions": [
+        "ADC_IN7",
+        "COMP1_INP11",
+        "COMP1_INN7",
+        "OPA2_INP",
+        "SEG16"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC4",
+      "packages": {
+        "LQFP64 R1": 24,
+        "QFN64 R1": 24,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "USART3_TX",
+        "COMP3_OUT",
+        "SPI1_NSS/I2S1_WS",
+        "USART1_TX",
+        "TIM2_CH1_ETR",
+        "IR_OUT"
+      ],
+      "additional_functions": [
+        "ADC_IN14",
+        "COMP1_INN8",
+        "SEG15"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC5",
+      "packages": {
+        "LQFP64 R1": 25,
+        "QFN64 R1": 25,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "USART3_RX",
+        "SPI1_MOSI/I2S1_SD",
+        "USART1_RX",
+        "TIM2_CH2"
+      ],
+      "additional_functions": [
+        "ADC_IN15",
+        "COMP1_INN9",
+        "SEG14"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB0",
+      "packages": {
+        "LQFP64 R1": 26,
+        "QFN64 R1": 26,
+        "LQFP48 C1": 18,
+        "QFN48 C1": 18,
+        "QFN32 K3": 14,
+        "QFN24 E1": 12
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "TIM3_CH3",
+        "TIM1_CH2N",
+        "USART3_CK",
+        "COMP1_OUT",
+        "SPI1_NSS/I2S1_WS",
+        "USART3_RX"
+      ],
+      "additional_functions": [
+        "ADC_IN8",
+        "COMP2_INN6",
+        "SEG13"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB1",
+      "packages": {
+        "LQFP64 R1": 27,
+        "QFN64 R1": 27,
+        "LQFP48 C1": 19,
+        "QFN48 C1": 19,
+        "QFN32 K3": 15,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "TIM14_CH1",
+        "TIM3_CH4",
+        "TIM1_CH3N",
+        "USART3_RTS",
+        "COMP3_OUT"
+      ],
+      "additional_functions": [
+        "ADC_IN9",
+        "COMP2_INP6",
+        "COMP2_INN7",
+        "COMP3_INP1",
+        "COMP3_INN1",
+        "SEG12"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB2",
+      "packages": {
+        "LQFP64 R1": 28,
+        "QFN64 R1": 28,
+        "LQFP48 C1": 20,
+        "QFN48 C1": 20,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI2_MISO/I2S2_MCK",
+        "USART3_TX"
+      ],
+      "additional_functions": [
+        "COMP2_INP7",
+        "COMP2_INN8",
+        "SEG11"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB10",
+      "packages": {
+        "LQFP64 R1": 29,
+        "QFN64 R1": 29,
+        "LQFP48 C1": 21,
+        "QFN48 C1": 21,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "I2C2_SCL",
+        "TIM2_CH3",
+        "USART3_TX",
+        "SPI2_SCK/I2S2_CK",
+        "COMP1_OUT",
+        "USART2_RTS",
+        "I2C1_SCL"
+      ],
+      "additional_functions": [
+        "COMP2_INP8",
+        "SEG10"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB11",
+      "packages": {
+        "LQFP64 R1": 30,
+        "QFN64 R1": 30,
+        "LQFP48 C1": 22,
+        "QFN48 C1": 22,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "I2C2_SDA",
+        "TIM2_CH4",
+        "USART3_RX",
+        "COMP2_OUT",
+        "SPI2_MOSI/I2S2_SD",
+        "USART2_CTS",
+        "I2C1_SDA"
+      ],
+      "additional_functions": [
+        "COMP3_INP2",
+        "COMP3_INN2",
+        "SEG9"
+      ],
+      "description": null
+    },
+    {
+      "name": "VSS",
+      "packages": {
+        "LQFP64 R1": 31,
+        "QFN64 R1": 31,
+        "LQFP48 C1": 23,
+        "QFN48 C1": 23,
+        "QFN32 K3": 16,
+        "QFN24 E1": null
+      },
+      "port_type": "G",
+      "port_structure": null,
+      "notes": null,
+      "alternate_functions": [],
+      "additional_functions": [],
+      "description": "Ground"
+    },
+    {
+      "name": "VCC",
+      "packages": {
+        "LQFP64 R1": 32,
+        "QFN64 R1": 32,
+        "LQFP48 C1": 24,
+        "QFN48 C1": 24,
+        "QFN32 K3": 17,
+        "QFN24 E1": 13
+      },
+      "port_type": "S",
+      "port_structure": null,
+      "notes": null,
+      "alternate_functions": [],
+      "additional_functions": [],
+      "description": "Digital power supply"
+    },
+    {
+      "name": "PB12",
+      "packages": {
+        "LQFP64 R1": 33,
+        "QFN64 R1": 33,
+        "LQFP48 C1": 25,
+        "QFN48 C1": 25,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI2_NSS/I2S2_WS",
+        "TIM1_BKIN",
+        "USART3_CK",
+        "TIM15_BKIN"
+      ],
+      "additional_functions": [
+        "COMP2_INN15",
+        "OPA3_INN",
+        "SEG8"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB13",
+      "packages": {
+        "LQFP64 R1": 34,
+        "QFN64 R1": 34,
+        "LQFP48 C1": 26,
+        "QFN48 C1": 26,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI2_SCK/I2S2_CK",
+        "TIM1_CH1N",
+        "USART3_CTS",
+        "I2C2_SCL",
+        "MCO",
+        "TIM15_CH1N",
+        "I2C1_SCL"
+      ],
+      "additional_functions": [
+        "COMP2_INP10",
+        "OPA3_INP",
+        "SEG7"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB14",
+      "packages": {
+        "LQFP64 R1": 35,
+        "QFN64 R1": 35,
+        "LQFP48 C1": 27,
+        "QFN48 C1": 27,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI2_MISO/I2S2_MCK",
+        "TIM15_CH1",
+        "TIM1_CH2N",
+        "USART3_RTS",
+        "I2C2_SDA",
+        "I2C1_SDA"
+      ],
+      "additional_functions": [
+        "COMP2_INP11",
+        "COMP3_INP3",
+        "COMP3_INN3",
+        "OPA3_OUT",
+        "SEG6"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB15",
+      "packages": {
+        "LQFP64 R1": 36,
+        "QFN64 R1": 36,
+        "LQFP48 C1": 28,
+        "QFN48 C1": 28,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI2_MOSI/I2S2_SD",
+        "TIM15_CH2",
+        "TIM1_CH3N",
+        "TIM15_CH1N"
+      ],
+      "additional_functions": [
+        "SEG5"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC6",
+      "packages": {
+        "LQFP64 R1": 37,
+        "QFN64 R1": 37,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "TIM3_CH1",
+        "SPI2_SCK/I2S2_CK",
+        "USART4_RX",
+        "TIM2_CH3"
+      ],
+      "additional_functions": [
+        "SEG4"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC7",
+      "packages": {
+        "LQFP64 R1": 38,
+        "QFN64 R1": 38,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "TIM3_CH2",
+        "SPI2_MISO/I2S2_MCK",
+        "USART4_TX",
+        "TIM2_CH4"
+      ],
+      "additional_functions": [
+        "COMP3_INN4",
+        "SEG3"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC8",
+      "packages": {
+        "LQFP64 R1": 39,
+        "QFN64 R1": 39,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "TIM3_CH3",
+        "SPI2_MOSI/I2S2_SD",
+        "USART4_CTS",
+        "TIM1_CH1"
+      ],
+      "additional_functions": [
+        "SEG2"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC9",
+      "packages": {
+        "LQFP64 R1": 40,
+        "QFN64 R1": 40,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "TIM3_CH4",
+        "SPI2_NSS/I2S2_WS",
+        "SPI1_SCK/I2S1_CK",
+        "USART4_RTS",
+        "TIM1_CH2"
+      ],
+      "additional_functions": [
+        "SEG1"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA8",
+      "packages": {
+        "LQFP64 R1": 41,
+        "QFN64 R1": 41,
+        "LQFP48 C1": 29,
+        "QFN48 C1": 29,
+        "QFN32 K3": 18,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "MCO",
+        "USART1_CK",
+        "TIM1_CH1",
+        "CTC_SYNC",
+        "SPI2_NSS",
+        "USART1_TX"
+      ],
+      "additional_functions": [
+        "COM0",
+        "OPA1_OUT"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA9",
+      "packages": {
+        "LQFP64 R1": 42,
+        "QFN64 R1": 42,
+        "LQFP48 C1": 30,
+        "QFN48 C1": 30,
+        "QFN32 K3": 19,
+        "QFN24 E1": 14
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "TIM15_BKIN",
+        "USART1_TX",
+        "TIM1_CH2",
+        "I2C1_SCL",
+        "SPI2_MISO/I2S2_MCK",
+        "MCO",
+        "I2C2_SCL"
+      ],
+      "additional_functions": [
+        "COM1",
+        "OPA1_INP"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA10",
+      "packages": {
+        "LQFP64 R1": 43,
+        "QFN64 R1": 43,
+        "LQFP48 C1": 31,
+        "QFN48 C1": 31,
+        "QFN32 K3": 20,
+        "QFN24 E1": 15
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "TIM17_BKIN",
+        "USART1_RX",
+        "TIM1_CH3",
+        "I2C1_SDA",
+        "SPI2_MOSI/I2S2_SD",
+        "I2C2_SDA"
+      ],
+      "additional_functions": [
+        "COM2",
+        "OPA1_INN"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA11",
+      "packages": {
+        "LQFP64 R1": 44,
+        "QFN64 R1": 44,
+        "LQFP48 C1": 32,
+        "QFN48 C1": 32,
+        "QFN32 K3": 21,
+        "QFN24 E1": 16
+      },
+      "port_type": "I/O",
+      "port_structure": "COM_U",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "USART1_CTS",
+        "TIM1_CH4",
+        "COMP1_OUT",
+        "SPI1_MISO/I2S1_MCK",
+        "TIM1_BKIN2"
+      ],
+      "additional_functions": [
+        "USB_DM",
+        "SEG0"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA12",
+      "packages": {
+        "LQFP64 R1": 45,
+        "QFN64 R1": 45,
+        "LQFP48 C1": 33,
+        "QFN48 C1": 33,
+        "QFN32 K3": 22,
+        "QFN24 E1": 17
+      },
+      "port_type": "I/O",
+      "port_structure": "COM_U",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "USART1_RTS",
+        "TIM1_ETR",
+        "COMP2_OUT",
+        "SPI1_MOSI/I2S1_SD",
+        "SPI1_SCK/I2S1_CK"
+      ],
+      "additional_functions": [
+        "USB_DP"
+      ],
+      "description": null
+    },
+    {
+      "name": "PA13-SWD",
+      "packages": {
+        "LQFP64 R1": 46,
+        "QFN64 R1": 46,
+        "LQFP48 C1": 34,
+        "QFN48 C1": 34,
+        "QFN32 K3": 23,
+        "QFN24 E1": 18
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": "(2)",
+      "alternate_functions": [
+        "EVENTOUT",
+        "SWDIO",
+        "IR_OUT",
+        "USART1_RX",
+        "COMP3_OUT",
+        "PVD_OUT"
+      ],
+      "additional_functions": [],
+      "description": null
+    },
+    {
+      "name": "PF5",
+      "packages": {
+        "LQFP64 R1": 47,
+        "QFN64 R1": 47,
+        "LQFP48 C1": 35,
+        "QFN48 C1": 35,
+        "QFN32 K3": 24,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "TIM1_BKIN2"
+      ],
+      "additional_functions": [
+        "RTC_OUT",
+        "COM3"
+      ],
+      "description": null
+    },
+    {
+      "name": "PF6",
+      "packages": {
+        "LQFP64 R1": 48,
+        "QFN64 R1": 48,
+        "LQFP48 C1": 36,
+        "QFN48 C1": 36,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "USART1_CTS"
+      ],
+      "additional_functions": [],
+      "description": null
+    },
+    {
+      "name": "PA14-SWC",
+      "packages": {
+        "LQFP64 R1": 49,
+        "QFN64 R1": 49,
+        "LQFP48 C1": 37,
+        "QFN48 C1": 37,
+        "QFN32 K3": 25,
+        "QFN24 E1": 19
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": "(2)",
+      "alternate_functions": [
+        "EVENTOUT",
+        "SWCLK",
+        "USART2_TX",
+        "USART1_TX",
+        "PVD_OUT"
+      ],
+      "additional_functions": [],
+      "description": null
+    },
+    {
+      "name": "PA15",
+      "packages": {
+        "LQFP64 R1": 50,
+        "QFN64 R1": 50,
+        "LQFP48 C1": 38,
+        "QFN48 C1": 38,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI1_NSS/I2S1_WS",
+        "USART2_RX",
+        "TIM2_CH1_ETR",
+        "USART4_RTS",
+        "USART3_RTS"
+      ],
+      "additional_functions": [],
+      "description": null
+    },
+    {
+      "name": "PC10",
+      "packages": {
+        "LQFP64 R1": 51,
+        "QFN64 R1": 51,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "USART4_TX",
+        "USART3_TX",
+        "TIM1_CH3"
+      ],
+      "additional_functions": [
+        "COM4/SEG39"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC11",
+      "packages": {
+        "LQFP64 R1": 52,
+        "QFN64 R1": 52,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "USART4_RX",
+        "USART3_RX",
+        "TIM1_CH4"
+      ],
+      "additional_functions": [
+        "COM5/SEG38"
+      ],
+      "description": null
+    },
+    {
+      "name": "PC12",
+      "packages": {
+        "LQFP64 R1": 53,
+        "QFN64 R1": 53,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "USART4_CK",
+        "USART3_CK",
+        "TIM14_CH1"
+      ],
+      "additional_functions": [
+        "COM6/SEG37"
+      ],
+      "description": null
+    },
+    {
+      "name": "PF7",
+      "packages": {
+        "LQFP64 R1": 54,
+        "QFN64 R1": 54,
+        "LQFP48 C1": null,
+        "QFN48 C1": null,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "TIM3_ETR",
+        "USART3_RTS",
+        "TIM1_CH1N"
+      ],
+      "additional_functions": [
+        "COM7/SEG36"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB3",
+      "packages": {
+        "LQFP64 R1": 55,
+        "QFN64 R1": 55,
+        "LQFP48 C1": 39,
+        "QFN48 C1": 39,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI1_SCK/I2S1_CK",
+        "TIM2_CH2",
+        "USART1_RTS",
+        "TIM1_CH2"
+      ],
+      "additional_functions": [
+        "COMP2_INN9",
+        "SEG35/VLCDH"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB4",
+      "packages": {
+        "LQFP64 R1": 56,
+        "QFN64 R1": 56,
+        "LQFP48 C1": 40,
+        "QFN48 C1": 40,
+        "QFN32 K3": 26,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "SPI1_MISO/I2S1_MCK",
+        "TIM3_CH1",
+        "USART1_CTS",
+        "USART1_CK",
+        "TIM1_CH2N",
+        "TIM17_BKIN"
+      ],
+      "additional_functions": [
+        "COMP1_INP12",
+        "COMP2_INP12",
+        "SEG34/VLCD3"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB5",
+      "packages": {
+        "LQFP64 R1": 57,
+        "QFN64 R1": 57,
+        "LQFP48 C1": 41,
+        "QFN48 C1": 41,
+        "QFN32 K3": 27,
+        "QFN24 E1": null
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "SPI1_MOSI/I2S1_SD",
+        "TIM3_CH2",
+        "TIM16_BKIN",
+        "I2C1_SMBA",
+        "USART1_CK",
+        "COMP2_OUT",
+        "USART1_RTS",
+        "USART1_TX",
+        "TIM1_CH3N"
+      ],
+      "additional_functions": [
+        "COMP1_INP13",
+        "SEG33/VLCD2"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB6",
+      "packages": {
+        "LQFP64 R1": 58,
+        "QFN64 R1": 58,
+        "LQFP48 C1": 42,
+        "QFN48 C1": 42,
+        "QFN32 K3": 28,
+        "QFN24 E1": 20
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "USART1_TX",
+        "I2C1_SCL",
+        "TIM16_CH1N",
+        "SPI2_MISO/I2S2_MCK",
+        "USART3_CTS",
+        "TIM1_CH3",
+        "I2C2_SCL"
+      ],
+      "additional_functions": [
+        "COMP1_INP14",
+        "COMP2_INP14",
+        "SEG32/VLCD1"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB7",
+      "packages": {
+        "LQFP64 R1": 59,
+        "QFN64 R1": 59,
+        "LQFP48 C1": 43,
+        "QFN48 C1": 43,
+        "QFN32 K3": 29,
+        "QFN24 E1": 21
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "USART1_RX",
+        "I2C1_SDA",
+        "TIM17_CH1N",
+        "USART4_CTS",
+        "SPI2_MOSI/I2S2_SD",
+        "I2C2_SDA",
+        "TIM1_CH1"
+      ],
+      "additional_functions": [
+        "PVD_IN",
+        "COMP2_INP15",
+        "SEG31"
+      ],
+      "description": null
+    },
+    {
+      "name": "PF8/BOOT",
+      "packages": {
+        "LQFP64 R1": 60,
+        "QFN64 R1": 60,
+        "LQFP48 C1": 44,
+        "QFN48 C1": 44,
+        "QFN32 K3": 30,
+        "QFN24 E1": 22
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": "(3)",
+      "alternate_functions": [],
+      "additional_functions": [
+        "SEG30"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB8",
+      "packages": {
+        "LQFP64 R1": 61,
+        "QFN64 R1": 61,
+        "LQFP48 C1": 45,
+        "QFN48 C1": 45,
+        "QFN32 K3": 31,
+        "QFN24 E1": 23
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "I2C1_SCL",
+        "I2C2_SCL",
+        "TIM16_CH1",
+        "SPI2_SCK/I2S2_CK",
+        "USART1_TX",
+        "USART3_TX",
+        "TIM15_BKIN",
+        "TIM1_CH1N"
+      ],
+      "additional_functions": [
+        "SEG29"
+      ],
+      "description": null
+    },
+    {
+      "name": "PB9",
+      "packages": {
+        "LQFP64 R1": 62,
+        "QFN64 R1": 62,
+        "LQFP48 C1": 46,
+        "QFN48 C1": 46,
+        "QFN32 K3": 32,
+        "QFN24 E1": 24
+      },
+      "port_type": "I/O",
+      "port_structure": "COM",
+      "notes": null,
+      "alternate_functions": [
+        "EVENTOUT",
+        "IR_OUT",
+        "I2C1_SDA",
+        "TIM17_CH1",
+        "SPI2_NSS/I2S2_WS",
+        "USART1_RX",
+        "USART3_RX",
+        "I2C2_SDA"
+      ],
+      "additional_functions": [
+        "SEG28"
+      ],
+      "description": null
+    },
+    {
+      "name": "VSS",
+      "packages": {
+        "LQFP64 R1": 63,
+        "QFN64 R1": 63,
+        "LQFP48 C1": 47,
+        "QFN48 C1": 47,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "G",
+      "port_structure": null,
+      "notes": null,
+      "alternate_functions": [],
+      "additional_functions": [],
+      "description": "Ground"
+    },
+    {
+      "name": "VCC",
+      "packages": {
+        "LQFP64 R1": 64,
+        "QFN64 R1": 64,
+        "LQFP48 C1": 48,
+        "QFN48 C1": 48,
+        "QFN32 K3": null,
+        "QFN24 E1": null
+      },
+      "port_type": "S",
+      "port_structure": null,
+      "notes": null,
+      "alternate_functions": [],
+      "additional_functions": [],
+      "description": "Digital power supply"
+    }
+  ]
+}
