@@ -1,0 +1,2601 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "PY32F071C1BT6"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U1"
+			(at 7.62 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PY32F071C1BT6"
+			(at 7.62 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+			(at -5.08 -43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 -45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PY32F071C1BT6 ARM Cortex-M0+ Microcontroller, LQFP-48"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "PY32 PY32F071 PY32F071C1BT6 ARM Cortex-M0+ MCU LQFP-48 Puya"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LQFP*7x7mm*P0.5mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PY32F071C1BT6_0_1"
+			(rectangle
+				(start -20.32 35.56)
+				(end 20.32 -38.1)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "PY32F071C1BT6_1_1"
+			(pin passive line
+				(at 22.86 -17.78 180)
+				(length 2.54)
+				(name "PF9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -22.86 15.24 0)
+				(length 2.54)
+				(name "PC13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PC13/SPI1_SCK/I2S1_CK" passive line)
+				(alternate "PC13/TIM1_BKIN" passive line)
+			)
+			(pin passive line
+				(at -22.86 12.7 0)
+				(length 2.54)
+				(name "PC14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PC14/OSC32_IN" passive line)
+				(alternate "PC14/TIM1_BKIN2" passive line)
+			)
+			(pin passive line
+				(at -22.86 10.16 0)
+				(length 2.54)
+				(name "PC15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PC15/OSC32_OUT" passive line)
+				(alternate "PC15/TIM15_BKIN" passive line)
+			)
+			(pin passive line
+				(at -22.86 22.86 0)
+				(length 2.54)
+				(name "PF0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF0/CTC_SYNC" passive line)
+				(alternate "PF0/OSC_IN" passive line)
+				(alternate "PF0/TIM14_CH1" passive line)
+				(alternate "PF0/TIM1_BKIN" passive line)
+				(alternate "PF0/USART2_TX" passive line)
+			)
+			(pin passive line
+				(at -22.86 20.32 0)
+				(length 2.54)
+				(name "PF1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF1/OSC_OUT" passive line)
+				(alternate "PF1/TIM15_CH1N" passive line)
+				(alternate "PF1/TIM1_CH1N" passive line)
+				(alternate "PF1/USART2_RX" passive line)
+			)
+			(pin passive line
+				(at -22.86 30.48 0)
+				(length 2.54)
+				(name "PF2/~{NRST}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF2/EVENTOUT" passive line)
+				(alternate "PF2/MCO" passive line)
+				(alternate "PF2/TIM1_CH2" passive line)
+			)
+			(pin power_in line
+				(at -2.54 -40.64 90)
+				(length 2.54)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 38.1 270)
+				(length 2.54)
+				(name "VCCA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 22.86 30.48 180)
+				(length 2.54)
+				(name "PA0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA0/ADC_IN0" passive line)
+				(alternate "PA0/COMP1_INN0" passive line)
+				(alternate "PA0/COMP1_INP4" passive line)
+				(alternate "PA0/COMP1_OUT" passive line)
+				(alternate "PA0/COMP2_INN4" passive line)
+				(alternate "PA0/COMP2_INP0" passive line)
+				(alternate "PA0/SEG23" passive line)
+				(alternate "PA0/SPI2_SCK/I2S2_CK" passive line)
+				(alternate "PA0/TIM2_CH1_ETR" passive line)
+				(alternate "PA0/USART2_CTS" passive line)
+				(alternate "PA0/USART4_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 27.94 180)
+				(length 2.54)
+				(name "PA1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA1/ADC_IN1" passive line)
+				(alternate "PA1/COMP1_INN1" passive line)
+				(alternate "PA1/COMP1_INP5" passive line)
+				(alternate "PA1/COMP2_INN5" passive line)
+				(alternate "PA1/COMP2_INP1" passive line)
+				(alternate "PA1/EVENTOUT" passive line)
+				(alternate "PA1/I2C1_SMBA" passive line)
+				(alternate "PA1/SEG22" passive line)
+				(alternate "PA1/SPI1_SCK/I2S1_CK" passive line)
+				(alternate "PA1/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PA1/TIM15_CH1N" passive line)
+				(alternate "PA1/TIM2_CH2" passive line)
+				(alternate "PA1/USART2_RTS" passive line)
+				(alternate "PA1/USART4_RX" passive line)
+			)
+			(pin passive line
+				(at 22.86 25.4 180)
+				(length 2.54)
+				(name "PA2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA2/ADC_IN2" passive line)
+				(alternate "PA2/COMP1_INN2" passive line)
+				(alternate "PA2/COMP1_INP6" passive line)
+				(alternate "PA2/COMP2_INP2" passive line)
+				(alternate "PA2/COMP2_OUT" passive line)
+				(alternate "PA2/SEG21" passive line)
+				(alternate "PA2/SPI1_MOSI/I2S1_SD" passive line)
+				(alternate "PA2/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PA2/TIM15_CH1" passive line)
+				(alternate "PA2/TIM2_CH3" passive line)
+				(alternate "PA2/USART2_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 22.86 180)
+				(length 2.54)
+				(name "PA3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA3/ADC_IN3" passive line)
+				(alternate "PA3/COMP1_INN3" passive line)
+				(alternate "PA3/COMP1_INP7" passive line)
+				(alternate "PA3/COMP2_INP3" passive line)
+				(alternate "PA3/EVENTOUT" passive line)
+				(alternate "PA3/SEG20" passive line)
+				(alternate "PA3/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PA3/SPI2_NSS/I2S2_WS" passive line)
+				(alternate "PA3/TIM15_CH2" passive line)
+				(alternate "PA3/TIM2_CH4" passive line)
+				(alternate "PA3/USART2_RX" passive line)
+			)
+			(pin passive line
+				(at 22.86 20.32 180)
+				(length 2.54)
+				(name "PA4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA4/ADC_IN4" passive line)
+				(alternate "PA4/COMP1_INN4" passive line)
+				(alternate "PA4/COMP1_INP8" passive line)
+				(alternate "PA4/COMP2_INP4" passive line)
+				(alternate "PA4/DAC1_OUT" passive line)
+				(alternate "PA4/EVENTOUT" passive line)
+				(alternate "PA4/PVD_OUT" passive line)
+				(alternate "PA4/SEG19" passive line)
+				(alternate "PA4/SPI1_NSS/I2S1_WS" passive line)
+				(alternate "PA4/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PA4/TIM14_CH1" passive line)
+				(alternate "PA4/USART2_CK" passive line)
+				(alternate "PA4/USART2_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 17.78 180)
+				(length 2.54)
+				(name "PA5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA5/ADC_IN5" passive line)
+				(alternate "PA5/COMP1_INN5" passive line)
+				(alternate "PA5/COMP1_INP9" passive line)
+				(alternate "PA5/COMP2_INP5" passive line)
+				(alternate "PA5/COMP3_INN0" passive line)
+				(alternate "PA5/COMP3_INP0" passive line)
+				(alternate "PA5/DAC2_OUT" passive line)
+				(alternate "PA5/EVENTOUT" passive line)
+				(alternate "PA5/OPA2_OUT" passive line)
+				(alternate "PA5/SEG18" passive line)
+				(alternate "PA5/SPI1_SCK/I2S1_CK" passive line)
+				(alternate "PA5/TIM2_CH1_ETR" passive line)
+				(alternate "PA5/USART3_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 15.24 180)
+				(length 2.54)
+				(name "PA6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA6/ADC_IN6" passive line)
+				(alternate "PA6/COMP1_INN6" passive line)
+				(alternate "PA6/COMP1_INP10" passive line)
+				(alternate "PA6/COMP1_OUT" passive line)
+				(alternate "PA6/EVENTOUT" passive line)
+				(alternate "PA6/OPA2_INN" passive line)
+				(alternate "PA6/SEG17" passive line)
+				(alternate "PA6/SPI1_MISO/I2S1_MCK" passive line)
+				(alternate "PA6/TIM16_CH1" passive line)
+				(alternate "PA6/TIM1_BKIN" passive line)
+				(alternate "PA6/TIM3_CH1" passive line)
+				(alternate "PA6/USART3_CTS" passive line)
+			)
+			(pin passive line
+				(at 22.86 12.7 180)
+				(length 2.54)
+				(name "PA7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA7/ADC_IN7" passive line)
+				(alternate "PA7/COMP1_INN7" passive line)
+				(alternate "PA7/COMP1_INP11" passive line)
+				(alternate "PA7/COMP2_OUT" passive line)
+				(alternate "PA7/EVENTOUT" passive line)
+				(alternate "PA7/OPA2_INP" passive line)
+				(alternate "PA7/SEG16" passive line)
+				(alternate "PA7/SPI1_MOSI/I2S1_SD" passive line)
+				(alternate "PA7/TIM14_CH1" passive line)
+				(alternate "PA7/TIM17_CH1" passive line)
+				(alternate "PA7/TIM1_CH1N" passive line)
+				(alternate "PA7/TIM3_CH2" passive line)
+			)
+			(pin passive line
+				(at -22.86 5.08 0)
+				(length 2.54)
+				(name "PB0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB0/ADC_IN8" passive line)
+				(alternate "PB0/COMP1_OUT" passive line)
+				(alternate "PB0/COMP2_INN6" passive line)
+				(alternate "PB0/EVENTOUT" passive line)
+				(alternate "PB0/SEG13" passive line)
+				(alternate "PB0/SPI1_NSS/I2S1_WS" passive line)
+				(alternate "PB0/TIM1_CH2N" passive line)
+				(alternate "PB0/TIM3_CH3" passive line)
+				(alternate "PB0/USART3_CK" passive line)
+				(alternate "PB0/USART3_RX" passive line)
+			)
+			(pin passive line
+				(at -22.86 2.54 0)
+				(length 2.54)
+				(name "PB1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB1/ADC_IN9" passive line)
+				(alternate "PB1/COMP2_INN7" passive line)
+				(alternate "PB1/COMP2_INP6" passive line)
+				(alternate "PB1/COMP3_INN1" passive line)
+				(alternate "PB1/COMP3_INP1" passive line)
+				(alternate "PB1/COMP3_OUT" passive line)
+				(alternate "PB1/EVENTOUT" passive line)
+				(alternate "PB1/SEG12" passive line)
+				(alternate "PB1/TIM14_CH1" passive line)
+				(alternate "PB1/TIM1_CH3N" passive line)
+				(alternate "PB1/TIM3_CH4" passive line)
+				(alternate "PB1/USART3_RTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 0 0)
+				(length 2.54)
+				(name "PB2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB2/COMP2_INN8" passive line)
+				(alternate "PB2/COMP2_INP7" passive line)
+				(alternate "PB2/EVENTOUT" passive line)
+				(alternate "PB2/SEG11" passive line)
+				(alternate "PB2/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PB2/USART3_TX" passive line)
+			)
+			(pin passive line
+				(at -22.86 -20.32 0)
+				(length 2.54)
+				(name "PB10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB10/COMP1_OUT" passive line)
+				(alternate "PB10/COMP2_INP8" passive line)
+				(alternate "PB10/I2C1_SCL" passive line)
+				(alternate "PB10/I2C2_SCL" passive line)
+				(alternate "PB10/SEG10" passive line)
+				(alternate "PB10/SPI2_SCK/I2S2_CK" passive line)
+				(alternate "PB10/TIM2_CH3" passive line)
+				(alternate "PB10/USART2_RTS" passive line)
+				(alternate "PB10/USART3_TX" passive line)
+			)
+			(pin passive line
+				(at -22.86 -22.86 0)
+				(length 2.54)
+				(name "PB11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB11/COMP2_OUT" passive line)
+				(alternate "PB11/COMP3_INN2" passive line)
+				(alternate "PB11/COMP3_INP2" passive line)
+				(alternate "PB11/EVENTOUT" passive line)
+				(alternate "PB11/I2C1_SDA" passive line)
+				(alternate "PB11/I2C2_SDA" passive line)
+				(alternate "PB11/SEG9" passive line)
+				(alternate "PB11/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PB11/TIM2_CH4" passive line)
+				(alternate "PB11/USART2_CTS" passive line)
+				(alternate "PB11/USART3_RX" passive line)
+			)
+			(pin power_in line
+				(at 0 -40.64 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 38.1 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -22.86 -25.4 0)
+				(length 2.54)
+				(name "PB12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB12/COMP2_INN15" passive line)
+				(alternate "PB12/EVENTOUT" passive line)
+				(alternate "PB12/OPA3_INN" passive line)
+				(alternate "PB12/SEG8" passive line)
+				(alternate "PB12/SPI2_NSS/I2S2_WS" passive line)
+				(alternate "PB12/TIM15_BKIN" passive line)
+				(alternate "PB12/TIM1_BKIN" passive line)
+				(alternate "PB12/USART3_CK" passive line)
+			)
+			(pin passive line
+				(at -22.86 -27.94 0)
+				(length 2.54)
+				(name "PB13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB13/COMP2_INP10" passive line)
+				(alternate "PB13/EVENTOUT" passive line)
+				(alternate "PB13/I2C1_SCL" passive line)
+				(alternate "PB13/I2C2_SCL" passive line)
+				(alternate "PB13/MCO" passive line)
+				(alternate "PB13/OPA3_INP" passive line)
+				(alternate "PB13/SEG7" passive line)
+				(alternate "PB13/SPI2_SCK/I2S2_CK" passive line)
+				(alternate "PB13/TIM15_CH1N" passive line)
+				(alternate "PB13/TIM1_CH1N" passive line)
+				(alternate "PB13/USART3_CTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -30.48 0)
+				(length 2.54)
+				(name "PB14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB14/COMP2_INP11" passive line)
+				(alternate "PB14/COMP3_INN3" passive line)
+				(alternate "PB14/COMP3_INP3" passive line)
+				(alternate "PB14/EVENTOUT" passive line)
+				(alternate "PB14/I2C1_SDA" passive line)
+				(alternate "PB14/I2C2_SDA" passive line)
+				(alternate "PB14/OPA3_OUT" passive line)
+				(alternate "PB14/SEG6" passive line)
+				(alternate "PB14/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PB14/TIM15_CH1" passive line)
+				(alternate "PB14/TIM1_CH2N" passive line)
+				(alternate "PB14/USART3_RTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -33.02 0)
+				(length 2.54)
+				(name "PB15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB15/EVENTOUT" passive line)
+				(alternate "PB15/SEG5" passive line)
+				(alternate "PB15/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PB15/TIM15_CH1N" passive line)
+				(alternate "PB15/TIM15_CH2" passive line)
+				(alternate "PB15/TIM1_CH3N" passive line)
+			)
+			(pin passive line
+				(at 22.86 10.16 180)
+				(length 2.54)
+				(name "PA8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA8/COM0" passive line)
+				(alternate "PA8/CTC_SYNC" passive line)
+				(alternate "PA8/EVENTOUT" passive line)
+				(alternate "PA8/MCO" passive line)
+				(alternate "PA8/OPA1_OUT" passive line)
+				(alternate "PA8/SPI2_NSS" passive line)
+				(alternate "PA8/TIM1_CH1" passive line)
+				(alternate "PA8/USART1_CK" passive line)
+				(alternate "PA8/USART1_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 7.62 180)
+				(length 2.54)
+				(name "PA9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA9/COM1" passive line)
+				(alternate "PA9/EVENTOUT" passive line)
+				(alternate "PA9/I2C1_SCL" passive line)
+				(alternate "PA9/I2C2_SCL" passive line)
+				(alternate "PA9/MCO" passive line)
+				(alternate "PA9/OPA1_INP" passive line)
+				(alternate "PA9/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PA9/TIM15_BKIN" passive line)
+				(alternate "PA9/TIM1_CH2" passive line)
+				(alternate "PA9/USART1_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 5.08 180)
+				(length 2.54)
+				(name "PA10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA10/COM2" passive line)
+				(alternate "PA10/EVENTOUT" passive line)
+				(alternate "PA10/I2C1_SDA" passive line)
+				(alternate "PA10/I2C2_SDA" passive line)
+				(alternate "PA10/OPA1_INN" passive line)
+				(alternate "PA10/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PA10/TIM17_BKIN" passive line)
+				(alternate "PA10/TIM1_CH3" passive line)
+				(alternate "PA10/USART1_RX" passive line)
+			)
+			(pin passive line
+				(at 22.86 2.54 180)
+				(length 2.54)
+				(name "PA11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA11/COMP1_OUT" passive line)
+				(alternate "PA11/EVENTOUT" passive line)
+				(alternate "PA11/SEG0" passive line)
+				(alternate "PA11/SPI1_MISO/I2S1_MCK" passive line)
+				(alternate "PA11/TIM1_BKIN2" passive line)
+				(alternate "PA11/TIM1_CH4" passive line)
+				(alternate "PA11/USART1_CTS" passive line)
+				(alternate "PA11/USB_DM" passive line)
+			)
+			(pin passive line
+				(at 22.86 0 180)
+				(length 2.54)
+				(name "PA12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA12/COMP2_OUT" passive line)
+				(alternate "PA12/EVENTOUT" passive line)
+				(alternate "PA12/SPI1_MOSI/I2S1_SD" passive line)
+				(alternate "PA12/SPI1_SCK/I2S1_CK" passive line)
+				(alternate "PA12/TIM1_ETR" passive line)
+				(alternate "PA12/USART1_RTS" passive line)
+				(alternate "PA12/USB_DP" passive line)
+			)
+			(pin passive line
+				(at 22.86 -2.54 180)
+				(length 2.54)
+				(name "PA13/SWD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA13/COMP3_OUT" passive line)
+				(alternate "PA13/EVENTOUT" passive line)
+				(alternate "PA13/IR_OUT" passive line)
+				(alternate "PA13/PVD_OUT" passive line)
+				(alternate "PA13/SWDIO" passive line)
+				(alternate "PA13/USART1_RX" passive line)
+			)
+			(pin passive line
+				(at 22.86 -12.7 180)
+				(length 2.54)
+				(name "PF5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF5/COM3" passive line)
+				(alternate "PF5/RTC_OUT" passive line)
+				(alternate "PF5/TIM1_BKIN2" passive line)
+			)
+			(pin passive line
+				(at 22.86 -15.24 180)
+				(length 2.54)
+				(name "PF6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF6/USART1_CTS" passive line)
+			)
+			(pin passive line
+				(at 22.86 -5.08 180)
+				(length 2.54)
+				(name "PA14/SWC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA14/EVENTOUT" passive line)
+				(alternate "PA14/PVD_OUT" passive line)
+				(alternate "PA14/SWCLK" passive line)
+				(alternate "PA14/USART1_TX" passive line)
+				(alternate "PA14/USART2_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 -7.62 180)
+				(length 2.54)
+				(name "PA15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA15/EVENTOUT" passive line)
+				(alternate "PA15/SPI1_NSS/I2S1_WS" passive line)
+				(alternate "PA15/TIM2_CH1_ETR" passive line)
+				(alternate "PA15/USART2_RX" passive line)
+				(alternate "PA15/USART3_RTS" passive line)
+				(alternate "PA15/USART4_RTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -2.54 0)
+				(length 2.54)
+				(name "PB3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB3/COMP2_INN9" passive line)
+				(alternate "PB3/EVENTOUT" passive line)
+				(alternate "PB3/SEG35/VLCDH" passive line)
+				(alternate "PB3/SPI1_SCK/I2S1_CK" passive line)
+				(alternate "PB3/TIM1_CH2" passive line)
+				(alternate "PB3/TIM2_CH2" passive line)
+				(alternate "PB3/USART1_RTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -5.08 0)
+				(length 2.54)
+				(name "PB4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB4/COMP1_INP12" passive line)
+				(alternate "PB4/COMP2_INP12" passive line)
+				(alternate "PB4/EVENTOUT" passive line)
+				(alternate "PB4/SEG34/VLCD3" passive line)
+				(alternate "PB4/SPI1_MISO/I2S1_MCK" passive line)
+				(alternate "PB4/TIM17_BKIN" passive line)
+				(alternate "PB4/TIM1_CH2N" passive line)
+				(alternate "PB4/TIM3_CH1" passive line)
+				(alternate "PB4/USART1_CK" passive line)
+				(alternate "PB4/USART1_CTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -7.62 0)
+				(length 2.54)
+				(name "PB5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB5/COMP1_INP13" passive line)
+				(alternate "PB5/COMP2_OUT" passive line)
+				(alternate "PB5/I2C1_SMBA" passive line)
+				(alternate "PB5/SEG33/VLCD2" passive line)
+				(alternate "PB5/SPI1_MOSI/I2S1_SD" passive line)
+				(alternate "PB5/TIM16_BKIN" passive line)
+				(alternate "PB5/TIM1_CH3N" passive line)
+				(alternate "PB5/TIM3_CH2" passive line)
+				(alternate "PB5/USART1_CK" passive line)
+				(alternate "PB5/USART1_RTS" passive line)
+				(alternate "PB5/USART1_TX" passive line)
+			)
+			(pin passive line
+				(at -22.86 -10.16 0)
+				(length 2.54)
+				(name "PB6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB6/COMP1_INP14" passive line)
+				(alternate "PB6/COMP2_INP14" passive line)
+				(alternate "PB6/EVENTOUT" passive line)
+				(alternate "PB6/I2C1_SCL" passive line)
+				(alternate "PB6/I2C2_SCL" passive line)
+				(alternate "PB6/SEG32/VLCD1" passive line)
+				(alternate "PB6/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PB6/TIM16_CH1N" passive line)
+				(alternate "PB6/TIM1_CH3" passive line)
+				(alternate "PB6/USART1_TX" passive line)
+				(alternate "PB6/USART3_CTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -12.7 0)
+				(length 2.54)
+				(name "PB7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB7/COMP2_INP15" passive line)
+				(alternate "PB7/EVENTOUT" passive line)
+				(alternate "PB7/I2C1_SDA" passive line)
+				(alternate "PB7/I2C2_SDA" passive line)
+				(alternate "PB7/PVD_IN" passive line)
+				(alternate "PB7/SEG31" passive line)
+				(alternate "PB7/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PB7/TIM17_CH1N" passive line)
+				(alternate "PB7/TIM1_CH1" passive line)
+				(alternate "PB7/USART1_RX" passive line)
+				(alternate "PB7/USART4_CTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 27.94 0)
+				(length 2.54)
+				(name "PF8/BOOT0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF8/SEG30" passive line)
+			)
+			(pin passive line
+				(at -22.86 -15.24 0)
+				(length 2.54)
+				(name "PB8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB8/EVENTOUT" passive line)
+				(alternate "PB8/I2C1_SCL" passive line)
+				(alternate "PB8/I2C2_SCL" passive line)
+				(alternate "PB8/SEG29" passive line)
+				(alternate "PB8/SPI2_SCK/I2S2_CK" passive line)
+				(alternate "PB8/TIM15_BKIN" passive line)
+				(alternate "PB8/TIM16_CH1" passive line)
+				(alternate "PB8/TIM1_CH1N" passive line)
+				(alternate "PB8/USART1_TX" passive line)
+				(alternate "PB8/USART3_TX" passive line)
+			)
+			(pin passive line
+				(at -22.86 -17.78 0)
+				(length 2.54)
+				(name "PB9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB9/EVENTOUT" passive line)
+				(alternate "PB9/I2C1_SDA" passive line)
+				(alternate "PB9/I2C2_SDA" passive line)
+				(alternate "PB9/IR_OUT" passive line)
+				(alternate "PB9/SEG28" passive line)
+				(alternate "PB9/SPI2_NSS/I2S2_WS" passive line)
+				(alternate "PB9/TIM17_CH1" passive line)
+				(alternate "PB9/USART1_RX" passive line)
+				(alternate "PB9/USART3_RX" passive line)
+			)
+			(pin power_in line
+				(at 2.54 -40.64 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "47"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 38.1 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "PY32F071C1BU6"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U1"
+			(at 7.62 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PY32F071C1BU6"
+			(at 7.62 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_6x6mm_P0.4mm_EP4.3x4.3mm_ThermalVias"
+			(at -5.08 -43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 -45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PY32F071C1BT6 ARM Cortex-M0+ Microcontroller, QFN-48"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "PY32 PY32F071 PY32F071C1BU6 ARM Cortex-M0+ MCU QFN-48 Puya"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LQFP*7x7mm*P0.5mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PY32F071C1BU6_0_1"
+			(rectangle
+				(start -20.32 35.56)
+				(end 20.32 -38.1)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "PY32F071C1BU6_1_1"
+			(pin passive line
+				(at 22.86 -17.78 180)
+				(length 2.54)
+				(name "PF9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -22.86 15.24 0)
+				(length 2.54)
+				(name "PC13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PC13/SPI1_SCK/I2S1_CK" passive line)
+				(alternate "PC13/TIM1_BKIN" passive line)
+			)
+			(pin passive line
+				(at -22.86 12.7 0)
+				(length 2.54)
+				(name "PC14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PC14/OSC32_IN" passive line)
+				(alternate "PC14/TIM1_BKIN2" passive line)
+			)
+			(pin passive line
+				(at -22.86 10.16 0)
+				(length 2.54)
+				(name "PC15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PC15/OSC32_OUT" passive line)
+				(alternate "PC15/TIM15_BKIN" passive line)
+			)
+			(pin passive line
+				(at -22.86 22.86 0)
+				(length 2.54)
+				(name "PF0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF0/CTC_SYNC" passive line)
+				(alternate "PF0/OSC_IN" passive line)
+				(alternate "PF0/TIM14_CH1" passive line)
+				(alternate "PF0/TIM1_BKIN" passive line)
+				(alternate "PF0/USART2_TX" passive line)
+			)
+			(pin passive line
+				(at -22.86 20.32 0)
+				(length 2.54)
+				(name "PF1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF1/OSC_OUT" passive line)
+				(alternate "PF1/TIM15_CH1N" passive line)
+				(alternate "PF1/TIM1_CH1N" passive line)
+				(alternate "PF1/USART2_RX" passive line)
+			)
+			(pin passive line
+				(at -22.86 30.48 0)
+				(length 2.54)
+				(name "PF2/~{NRST}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF2/EVENTOUT" passive line)
+				(alternate "PF2/MCO" passive line)
+				(alternate "PF2/TIM1_CH2" passive line)
+			)
+			(pin power_in line
+				(at -2.54 -40.64 90)
+				(length 2.54)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 38.1 270)
+				(length 2.54)
+				(name "VCCA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 22.86 30.48 180)
+				(length 2.54)
+				(name "PA0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA0/ADC_IN0" passive line)
+				(alternate "PA0/COMP1_INN0" passive line)
+				(alternate "PA0/COMP1_INP4" passive line)
+				(alternate "PA0/COMP1_OUT" passive line)
+				(alternate "PA0/COMP2_INN4" passive line)
+				(alternate "PA0/COMP2_INP0" passive line)
+				(alternate "PA0/SEG23" passive line)
+				(alternate "PA0/SPI2_SCK/I2S2_CK" passive line)
+				(alternate "PA0/TIM2_CH1_ETR" passive line)
+				(alternate "PA0/USART2_CTS" passive line)
+				(alternate "PA0/USART4_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 27.94 180)
+				(length 2.54)
+				(name "PA1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA1/ADC_IN1" passive line)
+				(alternate "PA1/COMP1_INN1" passive line)
+				(alternate "PA1/COMP1_INP5" passive line)
+				(alternate "PA1/COMP2_INN5" passive line)
+				(alternate "PA1/COMP2_INP1" passive line)
+				(alternate "PA1/EVENTOUT" passive line)
+				(alternate "PA1/I2C1_SMBA" passive line)
+				(alternate "PA1/SEG22" passive line)
+				(alternate "PA1/SPI1_SCK/I2S1_CK" passive line)
+				(alternate "PA1/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PA1/TIM15_CH1N" passive line)
+				(alternate "PA1/TIM2_CH2" passive line)
+				(alternate "PA1/USART2_RTS" passive line)
+				(alternate "PA1/USART4_RX" passive line)
+			)
+			(pin passive line
+				(at 22.86 25.4 180)
+				(length 2.54)
+				(name "PA2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA2/ADC_IN2" passive line)
+				(alternate "PA2/COMP1_INN2" passive line)
+				(alternate "PA2/COMP1_INP6" passive line)
+				(alternate "PA2/COMP2_INP2" passive line)
+				(alternate "PA2/COMP2_OUT" passive line)
+				(alternate "PA2/SEG21" passive line)
+				(alternate "PA2/SPI1_MOSI/I2S1_SD" passive line)
+				(alternate "PA2/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PA2/TIM15_CH1" passive line)
+				(alternate "PA2/TIM2_CH3" passive line)
+				(alternate "PA2/USART2_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 22.86 180)
+				(length 2.54)
+				(name "PA3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA3/ADC_IN3" passive line)
+				(alternate "PA3/COMP1_INN3" passive line)
+				(alternate "PA3/COMP1_INP7" passive line)
+				(alternate "PA3/COMP2_INP3" passive line)
+				(alternate "PA3/EVENTOUT" passive line)
+				(alternate "PA3/SEG20" passive line)
+				(alternate "PA3/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PA3/SPI2_NSS/I2S2_WS" passive line)
+				(alternate "PA3/TIM15_CH2" passive line)
+				(alternate "PA3/TIM2_CH4" passive line)
+				(alternate "PA3/USART2_RX" passive line)
+			)
+			(pin passive line
+				(at 22.86 20.32 180)
+				(length 2.54)
+				(name "PA4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA4/ADC_IN4" passive line)
+				(alternate "PA4/COMP1_INN4" passive line)
+				(alternate "PA4/COMP1_INP8" passive line)
+				(alternate "PA4/COMP2_INP4" passive line)
+				(alternate "PA4/DAC1_OUT" passive line)
+				(alternate "PA4/EVENTOUT" passive line)
+				(alternate "PA4/PVD_OUT" passive line)
+				(alternate "PA4/SEG19" passive line)
+				(alternate "PA4/SPI1_NSS/I2S1_WS" passive line)
+				(alternate "PA4/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PA4/TIM14_CH1" passive line)
+				(alternate "PA4/USART2_CK" passive line)
+				(alternate "PA4/USART2_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 17.78 180)
+				(length 2.54)
+				(name "PA5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA5/ADC_IN5" passive line)
+				(alternate "PA5/COMP1_INN5" passive line)
+				(alternate "PA5/COMP1_INP9" passive line)
+				(alternate "PA5/COMP2_INP5" passive line)
+				(alternate "PA5/COMP3_INN0" passive line)
+				(alternate "PA5/COMP3_INP0" passive line)
+				(alternate "PA5/DAC2_OUT" passive line)
+				(alternate "PA5/EVENTOUT" passive line)
+				(alternate "PA5/OPA2_OUT" passive line)
+				(alternate "PA5/SEG18" passive line)
+				(alternate "PA5/SPI1_SCK/I2S1_CK" passive line)
+				(alternate "PA5/TIM2_CH1_ETR" passive line)
+				(alternate "PA5/USART3_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 15.24 180)
+				(length 2.54)
+				(name "PA6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA6/ADC_IN6" passive line)
+				(alternate "PA6/COMP1_INN6" passive line)
+				(alternate "PA6/COMP1_INP10" passive line)
+				(alternate "PA6/COMP1_OUT" passive line)
+				(alternate "PA6/EVENTOUT" passive line)
+				(alternate "PA6/OPA2_INN" passive line)
+				(alternate "PA6/SEG17" passive line)
+				(alternate "PA6/SPI1_MISO/I2S1_MCK" passive line)
+				(alternate "PA6/TIM16_CH1" passive line)
+				(alternate "PA6/TIM1_BKIN" passive line)
+				(alternate "PA6/TIM3_CH1" passive line)
+				(alternate "PA6/USART3_CTS" passive line)
+			)
+			(pin passive line
+				(at 22.86 12.7 180)
+				(length 2.54)
+				(name "PA7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA7/ADC_IN7" passive line)
+				(alternate "PA7/COMP1_INN7" passive line)
+				(alternate "PA7/COMP1_INP11" passive line)
+				(alternate "PA7/COMP2_OUT" passive line)
+				(alternate "PA7/EVENTOUT" passive line)
+				(alternate "PA7/OPA2_INP" passive line)
+				(alternate "PA7/SEG16" passive line)
+				(alternate "PA7/SPI1_MOSI/I2S1_SD" passive line)
+				(alternate "PA7/TIM14_CH1" passive line)
+				(alternate "PA7/TIM17_CH1" passive line)
+				(alternate "PA7/TIM1_CH1N" passive line)
+				(alternate "PA7/TIM3_CH2" passive line)
+			)
+			(pin passive line
+				(at -22.86 5.08 0)
+				(length 2.54)
+				(name "PB0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB0/ADC_IN8" passive line)
+				(alternate "PB0/COMP1_OUT" passive line)
+				(alternate "PB0/COMP2_INN6" passive line)
+				(alternate "PB0/EVENTOUT" passive line)
+				(alternate "PB0/SEG13" passive line)
+				(alternate "PB0/SPI1_NSS/I2S1_WS" passive line)
+				(alternate "PB0/TIM1_CH2N" passive line)
+				(alternate "PB0/TIM3_CH3" passive line)
+				(alternate "PB0/USART3_CK" passive line)
+				(alternate "PB0/USART3_RX" passive line)
+			)
+			(pin passive line
+				(at -22.86 2.54 0)
+				(length 2.54)
+				(name "PB1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB1/ADC_IN9" passive line)
+				(alternate "PB1/COMP2_INN7" passive line)
+				(alternate "PB1/COMP2_INP6" passive line)
+				(alternate "PB1/COMP3_INN1" passive line)
+				(alternate "PB1/COMP3_INP1" passive line)
+				(alternate "PB1/COMP3_OUT" passive line)
+				(alternate "PB1/EVENTOUT" passive line)
+				(alternate "PB1/SEG12" passive line)
+				(alternate "PB1/TIM14_CH1" passive line)
+				(alternate "PB1/TIM1_CH3N" passive line)
+				(alternate "PB1/TIM3_CH4" passive line)
+				(alternate "PB1/USART3_RTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 0 0)
+				(length 2.54)
+				(name "PB2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB2/COMP2_INN8" passive line)
+				(alternate "PB2/COMP2_INP7" passive line)
+				(alternate "PB2/EVENTOUT" passive line)
+				(alternate "PB2/SEG11" passive line)
+				(alternate "PB2/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PB2/USART3_TX" passive line)
+			)
+			(pin passive line
+				(at -22.86 -20.32 0)
+				(length 2.54)
+				(name "PB10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB10/COMP1_OUT" passive line)
+				(alternate "PB10/COMP2_INP8" passive line)
+				(alternate "PB10/I2C1_SCL" passive line)
+				(alternate "PB10/I2C2_SCL" passive line)
+				(alternate "PB10/SEG10" passive line)
+				(alternate "PB10/SPI2_SCK/I2S2_CK" passive line)
+				(alternate "PB10/TIM2_CH3" passive line)
+				(alternate "PB10/USART2_RTS" passive line)
+				(alternate "PB10/USART3_TX" passive line)
+			)
+			(pin passive line
+				(at -22.86 -22.86 0)
+				(length 2.54)
+				(name "PB11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB11/COMP2_OUT" passive line)
+				(alternate "PB11/COMP3_INN2" passive line)
+				(alternate "PB11/COMP3_INP2" passive line)
+				(alternate "PB11/EVENTOUT" passive line)
+				(alternate "PB11/I2C1_SDA" passive line)
+				(alternate "PB11/I2C2_SDA" passive line)
+				(alternate "PB11/SEG9" passive line)
+				(alternate "PB11/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PB11/TIM2_CH4" passive line)
+				(alternate "PB11/USART2_CTS" passive line)
+				(alternate "PB11/USART3_RX" passive line)
+			)
+			(pin power_in line
+				(at 0 -40.64 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 38.1 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -22.86 -25.4 0)
+				(length 2.54)
+				(name "PB12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB12/COMP2_INN15" passive line)
+				(alternate "PB12/EVENTOUT" passive line)
+				(alternate "PB12/OPA3_INN" passive line)
+				(alternate "PB12/SEG8" passive line)
+				(alternate "PB12/SPI2_NSS/I2S2_WS" passive line)
+				(alternate "PB12/TIM15_BKIN" passive line)
+				(alternate "PB12/TIM1_BKIN" passive line)
+				(alternate "PB12/USART3_CK" passive line)
+			)
+			(pin passive line
+				(at -22.86 -27.94 0)
+				(length 2.54)
+				(name "PB13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB13/COMP2_INP10" passive line)
+				(alternate "PB13/EVENTOUT" passive line)
+				(alternate "PB13/I2C1_SCL" passive line)
+				(alternate "PB13/I2C2_SCL" passive line)
+				(alternate "PB13/MCO" passive line)
+				(alternate "PB13/OPA3_INP" passive line)
+				(alternate "PB13/SEG7" passive line)
+				(alternate "PB13/SPI2_SCK/I2S2_CK" passive line)
+				(alternate "PB13/TIM15_CH1N" passive line)
+				(alternate "PB13/TIM1_CH1N" passive line)
+				(alternate "PB13/USART3_CTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -30.48 0)
+				(length 2.54)
+				(name "PB14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB14/COMP2_INP11" passive line)
+				(alternate "PB14/COMP3_INN3" passive line)
+				(alternate "PB14/COMP3_INP3" passive line)
+				(alternate "PB14/EVENTOUT" passive line)
+				(alternate "PB14/I2C1_SDA" passive line)
+				(alternate "PB14/I2C2_SDA" passive line)
+				(alternate "PB14/OPA3_OUT" passive line)
+				(alternate "PB14/SEG6" passive line)
+				(alternate "PB14/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PB14/TIM15_CH1" passive line)
+				(alternate "PB14/TIM1_CH2N" passive line)
+				(alternate "PB14/USART3_RTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -33.02 0)
+				(length 2.54)
+				(name "PB15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB15/EVENTOUT" passive line)
+				(alternate "PB15/SEG5" passive line)
+				(alternate "PB15/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PB15/TIM15_CH1N" passive line)
+				(alternate "PB15/TIM15_CH2" passive line)
+				(alternate "PB15/TIM1_CH3N" passive line)
+			)
+			(pin passive line
+				(at 22.86 10.16 180)
+				(length 2.54)
+				(name "PA8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA8/COM0" passive line)
+				(alternate "PA8/CTC_SYNC" passive line)
+				(alternate "PA8/EVENTOUT" passive line)
+				(alternate "PA8/MCO" passive line)
+				(alternate "PA8/OPA1_OUT" passive line)
+				(alternate "PA8/SPI2_NSS" passive line)
+				(alternate "PA8/TIM1_CH1" passive line)
+				(alternate "PA8/USART1_CK" passive line)
+				(alternate "PA8/USART1_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 7.62 180)
+				(length 2.54)
+				(name "PA9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA9/COM1" passive line)
+				(alternate "PA9/EVENTOUT" passive line)
+				(alternate "PA9/I2C1_SCL" passive line)
+				(alternate "PA9/I2C2_SCL" passive line)
+				(alternate "PA9/MCO" passive line)
+				(alternate "PA9/OPA1_INP" passive line)
+				(alternate "PA9/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PA9/TIM15_BKIN" passive line)
+				(alternate "PA9/TIM1_CH2" passive line)
+				(alternate "PA9/USART1_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 5.08 180)
+				(length 2.54)
+				(name "PA10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA10/COM2" passive line)
+				(alternate "PA10/EVENTOUT" passive line)
+				(alternate "PA10/I2C1_SDA" passive line)
+				(alternate "PA10/I2C2_SDA" passive line)
+				(alternate "PA10/OPA1_INN" passive line)
+				(alternate "PA10/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PA10/TIM17_BKIN" passive line)
+				(alternate "PA10/TIM1_CH3" passive line)
+				(alternate "PA10/USART1_RX" passive line)
+			)
+			(pin passive line
+				(at 22.86 2.54 180)
+				(length 2.54)
+				(name "PA11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA11/COMP1_OUT" passive line)
+				(alternate "PA11/EVENTOUT" passive line)
+				(alternate "PA11/SEG0" passive line)
+				(alternate "PA11/SPI1_MISO/I2S1_MCK" passive line)
+				(alternate "PA11/TIM1_BKIN2" passive line)
+				(alternate "PA11/TIM1_CH4" passive line)
+				(alternate "PA11/USART1_CTS" passive line)
+				(alternate "PA11/USB_DM" passive line)
+			)
+			(pin passive line
+				(at 22.86 0 180)
+				(length 2.54)
+				(name "PA12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA12/COMP2_OUT" passive line)
+				(alternate "PA12/EVENTOUT" passive line)
+				(alternate "PA12/SPI1_MOSI/I2S1_SD" passive line)
+				(alternate "PA12/SPI1_SCK/I2S1_CK" passive line)
+				(alternate "PA12/TIM1_ETR" passive line)
+				(alternate "PA12/USART1_RTS" passive line)
+				(alternate "PA12/USB_DP" passive line)
+			)
+			(pin passive line
+				(at 22.86 -2.54 180)
+				(length 2.54)
+				(name "PA13/SWD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA13/COMP3_OUT" passive line)
+				(alternate "PA13/EVENTOUT" passive line)
+				(alternate "PA13/IR_OUT" passive line)
+				(alternate "PA13/PVD_OUT" passive line)
+				(alternate "PA13/SWDIO" passive line)
+				(alternate "PA13/USART1_RX" passive line)
+			)
+			(pin passive line
+				(at 22.86 -12.7 180)
+				(length 2.54)
+				(name "PF5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF5/COM3" passive line)
+				(alternate "PF5/RTC_OUT" passive line)
+				(alternate "PF5/TIM1_BKIN2" passive line)
+			)
+			(pin passive line
+				(at 22.86 -15.24 180)
+				(length 2.54)
+				(name "PF6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF6/USART1_CTS" passive line)
+			)
+			(pin passive line
+				(at 22.86 -5.08 180)
+				(length 2.54)
+				(name "PA14/SWC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA14/EVENTOUT" passive line)
+				(alternate "PA14/PVD_OUT" passive line)
+				(alternate "PA14/SWCLK" passive line)
+				(alternate "PA14/USART1_TX" passive line)
+				(alternate "PA14/USART2_TX" passive line)
+			)
+			(pin passive line
+				(at 22.86 -7.62 180)
+				(length 2.54)
+				(name "PA15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PA15/EVENTOUT" passive line)
+				(alternate "PA15/SPI1_NSS/I2S1_WS" passive line)
+				(alternate "PA15/TIM2_CH1_ETR" passive line)
+				(alternate "PA15/USART2_RX" passive line)
+				(alternate "PA15/USART3_RTS" passive line)
+				(alternate "PA15/USART4_RTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -2.54 0)
+				(length 2.54)
+				(name "PB3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB3/COMP2_INN9" passive line)
+				(alternate "PB3/EVENTOUT" passive line)
+				(alternate "PB3/SEG35/VLCDH" passive line)
+				(alternate "PB3/SPI1_SCK/I2S1_CK" passive line)
+				(alternate "PB3/TIM1_CH2" passive line)
+				(alternate "PB3/TIM2_CH2" passive line)
+				(alternate "PB3/USART1_RTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -5.08 0)
+				(length 2.54)
+				(name "PB4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB4/COMP1_INP12" passive line)
+				(alternate "PB4/COMP2_INP12" passive line)
+				(alternate "PB4/EVENTOUT" passive line)
+				(alternate "PB4/SEG34/VLCD3" passive line)
+				(alternate "PB4/SPI1_MISO/I2S1_MCK" passive line)
+				(alternate "PB4/TIM17_BKIN" passive line)
+				(alternate "PB4/TIM1_CH2N" passive line)
+				(alternate "PB4/TIM3_CH1" passive line)
+				(alternate "PB4/USART1_CK" passive line)
+				(alternate "PB4/USART1_CTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -7.62 0)
+				(length 2.54)
+				(name "PB5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB5/COMP1_INP13" passive line)
+				(alternate "PB5/COMP2_OUT" passive line)
+				(alternate "PB5/I2C1_SMBA" passive line)
+				(alternate "PB5/SEG33/VLCD2" passive line)
+				(alternate "PB5/SPI1_MOSI/I2S1_SD" passive line)
+				(alternate "PB5/TIM16_BKIN" passive line)
+				(alternate "PB5/TIM1_CH3N" passive line)
+				(alternate "PB5/TIM3_CH2" passive line)
+				(alternate "PB5/USART1_CK" passive line)
+				(alternate "PB5/USART1_RTS" passive line)
+				(alternate "PB5/USART1_TX" passive line)
+			)
+			(pin passive line
+				(at -22.86 -10.16 0)
+				(length 2.54)
+				(name "PB6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB6/COMP1_INP14" passive line)
+				(alternate "PB6/COMP2_INP14" passive line)
+				(alternate "PB6/EVENTOUT" passive line)
+				(alternate "PB6/I2C1_SCL" passive line)
+				(alternate "PB6/I2C2_SCL" passive line)
+				(alternate "PB6/SEG32/VLCD1" passive line)
+				(alternate "PB6/SPI2_MISO/I2S2_MCK" passive line)
+				(alternate "PB6/TIM16_CH1N" passive line)
+				(alternate "PB6/TIM1_CH3" passive line)
+				(alternate "PB6/USART1_TX" passive line)
+				(alternate "PB6/USART3_CTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 -12.7 0)
+				(length 2.54)
+				(name "PB7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB7/COMP2_INP15" passive line)
+				(alternate "PB7/EVENTOUT" passive line)
+				(alternate "PB7/I2C1_SDA" passive line)
+				(alternate "PB7/I2C2_SDA" passive line)
+				(alternate "PB7/PVD_IN" passive line)
+				(alternate "PB7/SEG31" passive line)
+				(alternate "PB7/SPI2_MOSI/I2S2_SD" passive line)
+				(alternate "PB7/TIM17_CH1N" passive line)
+				(alternate "PB7/TIM1_CH1" passive line)
+				(alternate "PB7/USART1_RX" passive line)
+				(alternate "PB7/USART4_CTS" passive line)
+			)
+			(pin passive line
+				(at -22.86 27.94 0)
+				(length 2.54)
+				(name "PF8/BOOT0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PF8/SEG30" passive line)
+			)
+			(pin passive line
+				(at -22.86 -15.24 0)
+				(length 2.54)
+				(name "PB8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB8/EVENTOUT" passive line)
+				(alternate "PB8/I2C1_SCL" passive line)
+				(alternate "PB8/I2C2_SCL" passive line)
+				(alternate "PB8/SEG29" passive line)
+				(alternate "PB8/SPI2_SCK/I2S2_CK" passive line)
+				(alternate "PB8/TIM15_BKIN" passive line)
+				(alternate "PB8/TIM16_CH1" passive line)
+				(alternate "PB8/TIM1_CH1N" passive line)
+				(alternate "PB8/USART1_TX" passive line)
+				(alternate "PB8/USART3_TX" passive line)
+			)
+			(pin passive line
+				(at -22.86 -17.78 0)
+				(length 2.54)
+				(name "PB9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "PB9/EVENTOUT" passive line)
+				(alternate "PB9/I2C1_SDA" passive line)
+				(alternate "PB9/I2C2_SDA" passive line)
+				(alternate "PB9/IR_OUT" passive line)
+				(alternate "PB9/SEG28" passive line)
+				(alternate "PB9/SPI2_NSS/I2S2_WS" passive line)
+				(alternate "PB9/TIM17_CH1" passive line)
+				(alternate "PB9/USART1_RX" passive line)
+				(alternate "PB9/USART3_RX" passive line)
+			)
+			(pin power_in line
+				(at 2.54 -40.64 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "47"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 38.1 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

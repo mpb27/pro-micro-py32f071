@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "MCU_Puya_F071") (type "KiCad") (uri "../libraries/MCU_Puya_F071.kicad_sym") (options "") (descr ""))
+)
