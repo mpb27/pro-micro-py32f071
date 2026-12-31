@@ -689,7 +689,7 @@
         "uuid": "bf2b89d1-25af-4288-bb52-a0794773c52f"
       }
     ],
-    "used_designators": "#PWR1-27,#SYM1,C1-7,D1-2,F1,H1,J1-2,J4-5,LED1-3,R1-11,SW1-2,U1-3,Y1-2",
+    "used_designators": "#PWR1-27,#SYM1,C1-7,D1-3,F1,H1,J1-2,J4-5,LED1-3,R1-11,SW1-2,U1-3,Y1-2",
     "variants": []
   },
   "sheets": [
