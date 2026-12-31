@@ -91,14 +91,23 @@ Exported via `kicad-cli sch export bom`:
   - Apply KiCad → JLCPCB rotation offsets (`(raw_rot + offset) % 360`)
 - Designators are one-per-row (no ranges), matching the regenerated BOM.
 - All 32 populated components are on `Top`.
-- KiCad → JLCPCB rotation offsets applied:
-  - `SOT-23` (`U3`): `+180°`
-  - `SOT-323_SC-70` (`D1`, `D2`): `+180°`
-  - `D_SOD-323` (`D3`): `+180°`
-  - `LED_0603_1608Metric` (`LED1`–`LED3`): `+180°`
-  - `LQFP-48_7x7mm_P0.5mm` (`U1`): `+270°`
-  - `USB_C_Receptacle_G-Switch_GT-USB-7010ASV` (`J4`): `+180°`
-  - Symmetric footprints (passives, `Y1`, `SW1`, `SW2`): `0°`
+- KiCad PCB → JLCPCB CPL rotation offsets (`(raw_rot + offset) % 360`):
+
+  | Footprint | Designators | Offset | Notes |
+  | --- | --- | --- | --- |
+  | `C_0402_1005Metric` | `C1`, `C4`–`C7`, `C10`, `C11` | `0°` | Symmetric |
+  | `C_0805_2012Metric` | `C2` | `0°` | Symmetric |
+  | `R_0402_1005Metric` | `R1`–`R11` | `0°` | Symmetric |
+  | `Fuse_0603_1608Metric` | `F1` | `0°` | Symmetric |
+  | `Crystal_SMD_3225-4Pin_3.2x2.5mm` | `Y1` | `0°` | Symmetric |
+  | `SW_SPST_TS-1088-xR020` | `SW1`, `SW2` | `0°` | Symmetric |
+  | `D_SOD-882` | `D2`, `D4` | `0°` | Verify polarity in JLCPCB viewer |
+  | `D_SOD-323` | `D3` | `+180°` | Standard KiCad→JLCPCB SOD-323 |
+  | `SOT-23` | `U3` | `+180°` | Standard KiCad→JLCPCB SOT-23 |
+  | `SOT-323_SC-70` | `D1` | `+180°` | Standard KiCad→JLCPCB SOT-323 |
+  | `LED_0603_1608Metric` | `LED1`–`LED3` | `0°` | Verified in JLCPCB viewer (corrected from `+180°`) |
+  | `LQFP-48_7x7mm_P0.5mm` | `U1` | `+270°` | Standard KiCad→JLCPCB LQFP-48 |
+  | `USB_C_Receptacle_G-Switch_GT-USB-7010ASV` | `J4` | `0°` | Verified in JLCPCB viewer (corrected from `+180°`) |
 - Always visually verify polarized/IC/connector orientations (`U1`, `J4`, `D1`–`D3`, `U3`, `LED1`–`LED3`) in JLCPCB's placement viewer before ordering.
 
 ## Updating `README.md`
