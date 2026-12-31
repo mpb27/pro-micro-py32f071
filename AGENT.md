@@ -1,35 +1,37 @@
 # AGENT.md
 
-Conventions, BOM decisions, and part-selection rationale for `pro-micro-py32f071`.
+Conventions, BOM decisions, part-selection rationale, and release procedures for `pro-micro-py32f071`.
 
 ## Project Layout
 - Active KiCad project: `kicad/v1/pro-micro-py32f071-v1.kicad_pro`
 - Schematic: `kicad/v1/pro-micro-py32f071-v1.kicad_sch`
-- PCB: `kicad/v1/pro-micro-py32f071-v1.kicad_pcb`
-- Exported BOM: `kicad/v1/output/bom.csv`
+- PCB: `kicad/v1/pro-micro-py32f071-v1.kicad_pcb` (4-layer: `F.Cu`, `In1.Cu`, `In2.Cu`, `B.Cu`)
+- Working BOM export: `kicad/v1/output/bom.csv`
+- Release artifacts: `release/v1/`
+- Reference datasheets & specs: `references/`
 
 ## Schematic Field Conventions
-- Custom fields added (all **hidden** on the schematic canvas):
+- Custom fields added to all BOM components (all **hidden** on the schematic canvas):
   - `LCSC`
   - `Manufacturer`
   - `MPN`
 - `Description`: Digi-Key style, **ALL CAPS**, including component technology (e.g., `RES 1K OHM 1% 1/16W 0402 THICK FILM`, `CAP CER 0.1UF 16V 10% X7R 0402 MLCC`).
 - `Datasheet`:
-  - Keep existing part-specific manufacturer datasheet URLs (`D2` originally had one before replacement; `U3` keeps `cj-elec.com` URL).
+  - Keep existing part-specific manufacturer datasheet URLs (`U3` keeps `cj-elec.com` URL).
   - For generic-`Value` parts (resistors, capacitors, pin headers) and parts whose ordering code/datasheet was updated (`J4`, `J5`, `D2`), use `https://www.lcsc.com/datasheet/<LCSC>.pdf`.
 - `Value` and `Footprint`: Keep existing values/footprints unless a specific part substitution is made (`D2` updated to `TPSP0502BAJTG`).
 - Graphic symbols (`LOGO1`, `LOGO2`): Leave untouched; keep `in_bom no` so they are excluded from BOM exports.
 
 ## BOM & Part Selection Decisions
 - **JLCPCB assembly preference:** Prefer **Basic** or **Preferred Extended** parts for resistors and capacitors.
-  - **0.1 µF 0402 (`C1`, `C4–C6`):** `C1525` (`CL05B104KO5NNNC`, Samsung, 16 V X7R ±10%, **Basic**).
-  - **1 µF 0402 (`C7`):** `C52923` (`CL05A105KA5NQNC`, Samsung, 25 V X5R ±10%, **Basic**).
-  - **10 µF 0805 (`C2`):** `C15850` (`CL21A106KAYNNNE`, Samsung, 25 V X5R ±10%, **Basic**).
-  - **10 pF 0402 (`C10`, `C11`):** `C32949` (`CL05C100JB5NNNC`, Samsung, 50 V C0G/NP0 ±5%, **Basic**).
+  - **0.1 µF 0402 (`C1`, `C4–C6`):** `C1525` (`CL05B104KO5NNNC`, Samsung Electro-Mechanics, 16 V X7R ±10%, **Basic**).
+  - **1 µF 0402 (`C7`):** `C52923` (`CL05A105KA5NQNC`, Samsung Electro-Mechanics, 25 V X5R ±10%, **Basic**).
+  - **10 µF 0805 (`C2`):** `C15850` (`CL21A106KAYNNNE`, Samsung Electro-Mechanics, 25 V X5R ±10%, **Basic**).
+  - **10 pF 0402 (`C10`, `C11`):** `C32949` (`CL05C100JB5NNNC`, Samsung Electro-Mechanics, 50 V C0G/NP0 ±5%, **Basic**).
   - **1 kΩ / 5.1 kΩ 0402:** UNI-ROYAL `C11702` (`0402WGF1001TCE`) and `C25905` (`0402WGF5101TCE`), both **Basic**.
   - **68 Ω 0402 (`R1`, `R2`):** UNI-ROYAL `C25131` (`0402WGF680JTCE`, **Extended**) — no Basic 68 Ω 0402 resistor exists on JLCPCB.
 - **Exact MPN parts:** Keep schematic MPNs verbatim when available; flag sourcing issues instead of silently substituting.
-  - **`U1` (`PY32F071C1BT6`):** Not present in LCSC/jlcsearch catalog; `LCSC` left blank (QFN-48 variant `PY32F071C1BU6TR` exists on LCSC).
+  - **`U1` (`PY32F071C1BT6`):** Not present in LCSC/jlcsearch catalog; `LCSC` left blank (QFN-48 variant `PY32F071C1BU6TR` exists on LCSC). Still included in the JLCPCB BOM/CPL with blank LCSC for review.
 - **Pin headers (`J1`/`J3` 1×12, `J2` 1×05):**
   - Marked **DNP** (unpopulated, Pro Micro style).
   - Assigned standard 2.54 mm vertical male unshrouded reference headers with 6 mm mating post (`XFCN` `PZ254V-11-12P` / `C2840012` and `PZ254V-11-05P` / `C492404`).
@@ -38,12 +40,66 @@ Conventions, BOM decisions, and part-selection rationale for `pro-micro-py32f071
   - Replaced with **`TPSP0502BAJTG`** (`C19829474`, Tech Public, SOT-323, **unidirectional** 2-ch TVS/ESD, ~50 pF). Chosen intentionally for higher capacitance to assist with USB data-line filtering without adding extra capacitors.
   - Note: `jlcsearch` metadata mislabeled `TPSP0502BAJTG` as bidirectional; `Description` in the schematic is corrected to `UNIDIR`.
   - Documented low-capacitance alternate in `README.md`: `PESD5V0L2UU` (`C28646364`, Tech Public, SOT-323, ~0.35 pF).
-- **USB-C receptacle (`J4`):** Kept `GT-USB-7010ASV` (`C2988369`, G-Switch); replaced generic `usb_type-c.zip` datasheet URL with `https://www.lcsc.com/datasheet/C2988369.pdf`.
 - **Shunt voltage reference (`U3`):** Currently `CJ432` (`C2910208`, JSCJ, SOT-23). Note: consider trying **`CJ431`** in a future revision if 2.5 V is acceptable, since it wouldn't need extra resistors.
+- **USB-C receptacle (`J4`):** Kept `GT-USB-7010ASV` (`C2988369`, G-Switch); replaced generic `usb_type-c.zip` datasheet URL with `https://www.lcsc.com/datasheet/C2988369.pdf`.
 - **JST SH connector (`J5`):** Marked **DNP**; full LCSC ordering code `SM03B-SRSS-TB(LF)(SN)` (`C160403`, JST).
 
-## Validation & Export Workflow
-- Export grouped BOM CSV via `kicad-cli sch export bom` with columns:
-  `Refs,Value,Footprint,Qty,Description,Manufacturer,MPN,LCSC,Datasheet,DNP`
-  grouped by `Value,Footprint,MPN,LCSC`.
-- Do not automatically run ERC after BOM-only edits unless requested; the maintainer reviews schematic changes and propagates them to the PCB manually.
+## Validation Workflow
+- Do not automatically run ERC/DRC after BOM-only or release-export edits unless requested; the maintainer runs DRC/ERC in KiCad and propagates schematic changes to the PCB manually.
+- Always check for KiCad lock files (`~*.lck`) before modifying `.kicad_sch` or `.kicad_pcb` directly.
+
+## Release Packaging (`release/v1/`)
+### Naming Convention
+Files inside `release/v<N>/` use `"Pro Micro PY32F071 - <Artifact> - V<N>.<ext>"`:
+- `Pro Micro PY32F071 - Schematic - V1.pdf`
+- `Pro Micro PY32F071 - Gerbers - V1.zip` (zip only; no loose gerber files)
+- `Pro Micro PY32F071 - BOM - JLCPCB - V1.csv`
+- `Pro Micro PY32F071 - CPL - JLCPCB - V1.csv`
+
+### Working BOM (`kicad/v1/output/bom.csv`)
+Exported via `kicad-cli sch export bom`:
+- Columns: `Refs,Value,Footprint,Qty,Description,Manufacturer,MPN,LCSC,Datasheet,DNP`
+- Grouped by: `Value,Footprint,MPN,LCSC`
+- Includes DNP parts (labeled `DNP` in the `DNP` column) and excludes `in_bom no` logos.
+
+### JLCPCB BOM (`Pro Micro PY32F071 - BOM - JLCPCB - V1.csv`)
+- Export **directly** via `kicad-cli sch export bom` (no Python post-processing required):
+  ```bash
+  kicad-cli sch export bom \
+    --fields 'Value,Reference,Footprint,LCSC' \
+    --labels 'Comment,Designator,Footprint,LCSC Part #' \
+    --group-by 'Value,Footprint,LCSC' \
+    --ref-range-delimiter "" \
+    --exclude-dnp \
+    -o "release/v1/Pro Micro PY32F071 - BOM - JLCPCB - V1.csv" \
+    "kicad/v1/pro-micro-py32f071-v1.kicad_sch"
+  ```
+- `--ref-range-delimiter ""` is **required** — JLCPCB rejects KiCad's hyphenated designator ranges (e.g., `C4-C6`, `R6-R8`, `R9-R11`) and requires explicit comma-separated lists.
+- Excludes DNP (`J1`, `J2`, `J3`, `J5`) and `LOGO1`/`LOGO2`.
+- Keeps KiCad library prefixes in `Footprint` (accepted by JLCPCB) and keeps `U1` with a blank `LCSC Part #`.
+
+### JLCPCB Gerbers ZIP (`Pro Micro PY32F071 - Gerbers - V1.zip`)
+- 4-layer Gerbers via `kicad-cli pcb export gerbers --subtract-soldermask --use-drill-file-origin`:
+  - `F.Cu`, `In1.Cu`, `In2.Cu`, `B.Cu`, `F.Mask`, `B.Mask`, `F.Silkscreen`, `B.Silkscreen`, `F.Paste`, `B.Paste`, `Edge.Cuts`
+- Excellon drills via `kicad-cli pcb export drill --format excellon --drill-origin absolute --excellon-units mm --excellon-separate-th --generate-map --map-format gerberx2` (separate `PTH.drl` and `NPTH.drl`).
+
+### JLCPCB CPL (`Pro Micro PY32F071 - CPL - JLCPCB - V1.csv`)
+- Generated from `kicad-cli pcb export pos --format csv --units mm --side both --use-drill-file-origin`, then post-processed to:
+  - Rename headers to `Designator,Mid X,Mid Y,Layer,Rotation`
+  - Append `mm` suffix (`0.0000mm`) and capitalize `Layer` (`Top`/`Bottom`)
+  - Exclude DNP refs (`J1`, `J2`, `J3`, `J5`)
+  - Apply KiCad → JLCPCB rotation offsets (`(raw_rot + offset) % 360`)
+- Designators are one-per-row (no ranges), matching the regenerated BOM.
+- All 32 populated components are on `Top`.
+- KiCad → JLCPCB rotation offsets applied:
+  - `SOT-23` (`U3`): `+180°`
+  - `SOT-323_SC-70` (`D1`, `D2`): `+180°`
+  - `D_SOD-323` (`D3`): `+180°`
+  - `LED_0603_1608Metric` (`LED1`–`LED3`): `+180°`
+  - `LQFP-48_7x7mm_P0.5mm` (`U1`): `+270°`
+  - `USB_C_Receptacle_G-Switch_GT-USB-7010ASV` (`J4`): `+180°`
+  - Symmetric footprints (passives, `Y1`, `SW1`, `SW2`): `0°`
+- Always visually verify polarized/IC/connector orientations (`U1`, `J4`, `D1`–`D3`, `U3`, `LED1`–`LED3`) in JLCPCB's placement viewer before ordering.
+
+## Updating `README.md`
+Keep the BOM table in `README.md` synchronized with `kicad/v1/output/bom.csv`, including each part's JLCPCB classification (`Basic`, `Preferred Extended`, `Extended`, `Extended (DNP)`, or `N/A`) and sourcing notes.
