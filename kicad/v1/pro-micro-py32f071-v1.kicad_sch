@@ -2921,6 +2921,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Polyfuse"
 			(pin_numbers
 				(hide yes)
@@ -6810,6 +6976,12 @@
 		(uuid "5ca49bf3-b81b-4022-8608-bf5146aa3b5d")
 	)
 	(junction
+		(at 208.28 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62579760-242c-430c-a182-8aa88317ac9e")
+	)
+	(junction
 		(at 182.88 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7111,6 +7283,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 100.33) (xy 205.74 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1365b4a2-3b64-4e32-add0-c6e0c96bb155")
+	)
+	(wire
+		(pts
 			(xy 160.02 109.22) (xy 160.02 111.76)
 		)
 		(stroke
@@ -7168,6 +7350,16 @@
 			(type default)
 		)
 		(uuid "1cd2e987-955b-46e9-a670-fcc166813ef1")
+	)
+	(wire
+		(pts
+			(xy 205.74 101.6) (xy 210.82 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d30d5c2-bcb4-4964-a11d-8f2194fbedab")
 	)
 	(wire
 		(pts
@@ -8031,6 +8223,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 83.82) (xy 210.82 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a022ee93-d6dd-4404-8e14-dcd5ce6a6dd8")
+	)
+	(wire
+		(pts
 			(xy 60.96 170.18) (xy 60.96 180.34)
 		)
 		(stroke
@@ -8241,6 +8443,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 86.36) (xy 205.74 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c886bab4-04a8-40ab-99ee-8e07d1f55d44")
+	)
+	(wire
+		(pts
 			(xy 81.28 88.9) (xy 93.98 88.9)
 		)
 		(stroke
@@ -8381,16 +8593,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 86.36) (xy 205.74 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dddcc94e-7893-4cfc-8426-f7ce9ef08fb8")
-	)
-	(wire
-		(pts
 			(xy 139.7 60.96) (xy 152.4 60.96)
 		)
 		(stroke
@@ -8458,6 +8660,16 @@
 			(type default)
 		)
 		(uuid "e4785da4-99fb-44d3-9713-88bd41654445")
+	)
+	(wire
+		(pts
+			(xy 210.82 100.33) (xy 210.82 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4e110a2-4507-4133-bc10-96fd734e756a")
 	)
 	(wire
 		(pts
@@ -8618,16 +8830,6 @@
 			(type default)
 		)
 		(uuid "fb85ac9b-a771-451c-88ef-2ad7edb30a94")
-	)
-	(wire
-		(pts
-			(xy 210.82 83.82) (xy 210.82 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc343ef5-bec5-4ddc-be48-e0f129d85877")
 	)
 	(wire
 		(pts
@@ -17780,7 +17982,7 @@
 		)
 		(uuid "9f371072-05f4-4334-9e0d-25bca10d2fc0")
 	)
-	(label "+2V5-SHUNT"
+	(label "+3V1-SHUNT"
 		(at 190.5 111.76 180)
 		(effects
 			(font
@@ -18567,124 +18769,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SP0502BAJT")
-		(at 208.28 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0f46d24d-d548-4b42-8bd7-0047d58d0b9c")
-		(property "Reference" "D2"
-			(at 213.36 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPSP0502BAJTG"
-			(at 213.36 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 213.995 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C19829474.pdf"
-			(at 211.455 93.345 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS DIODE 5.5VWM 10VC 2CH UNIDIR 50PF SOT-323 ESD"
-			(at 208.28 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C19829474"
-			(at 208.28 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Tech Public"
-			(at 208.28 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPSP0502BAJTG"
-			(at 208.28 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e114cef-217f-4128-8c0e-f28933868900")
-		)
-		(pin "2"
-			(uuid "58d36570-12a7-464e-a28c-dfa2b787f1a4")
-		)
-		(pin "3"
-			(uuid "27c068f1-315b-416a-877c-134d9165722f")
-		)
-		(instances
-			(project "pro-micro-py32f071-v1"
-				(path "/bf2b89d1-25af-4288-bb52-a0794773c52f"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 160.02 99.06 0)
 		(unit 1)
@@ -19012,7 +19096,7 @@
 				)
 			)
 		)
-		(property "Value" "68"
+		(property "Value" "51"
 			(at 172.72 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19033,7 +19117,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C25131.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25125.pdf"
 			(at 172.72 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -19044,7 +19128,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 68 OHM 1% 1/16W 0402 THICK FILM"
+		(property "Description" "RES 51 OHM 1% 1/16W 0402 THICK FILM"
 			(at 172.72 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -19055,7 +19139,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25131"
+		(property "LCSC" "C25125"
 			(at 172.72 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -19077,7 +19161,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF680JTCE"
+		(property "MPN" "0402WGF510JTCE"
 			(at 172.72 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -20317,7 +20401,7 @@
 				)
 			)
 		)
-		(property "Value" "68"
+		(property "Value" "51"
 			(at 180.34 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20338,7 +20422,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C25131.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25125.pdf"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20349,7 +20433,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 68 OHM 1% 1/16W 0402 THICK FILM"
+		(property "Description" "RES 51 OHM 1% 1/16W 0402 THICK FILM"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20360,7 +20444,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25131"
+		(property "LCSC" "C25125"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20382,7 +20466,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF680JTCE"
+		(property "MPN" "0402WGF510JTCE"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20431,7 +20515,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BAV70W"
+		(property "Value" "BAT54CW"
 			(at 187.96 100.2664 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20453,7 +20537,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C22392482.pdf"
 			(at 193.04 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -20464,7 +20548,7 @@
 				)
 			)
 		)
-		(property "Description" "DIODE ARRAY GP 75V 150MA COMMON CATHODE SOT-323 SWITCHING"
+		(property "Description" "DIODE ARRAY SCHOTTKY 30V 200MA COMMON CATHODE SOT-323"
 			(at 193.04 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20475,7 +20559,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C68980"
+		(property "LCSC" "C22392482"
 			(at 193.04 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20486,7 +20570,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JSCJ"
+		(property "Manufacturer" "R+O"
 			(at 193.04 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20497,7 +20581,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAV70W"
+		(property "MPN" "BAT54CW"
 			(at 193.04 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20728,10 +20812,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "809ee650-4196-4430-9505-ee65f5f22250")
 		(property "Reference" "U3"
-			(at 185.42 120.6499 90)
+			(at 185.42 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20741,8 +20824,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CJ432"
-			(at 185.42 123.1899 90)
+		(property "Value" "CJ432E-N3A-ARG"
+			(at 185.42 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20764,7 +20847,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.cj-elec.com/txUpfile/20134181474991806.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C47089429.pdf"
 			(at 182.88 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -20776,7 +20859,7 @@
 				)
 			)
 		)
-		(property "Description" "IC VREF SHUNT ADJ 1.25V-15V 1.5% 100MA SOT-23"
+		(property "Description" "IC VREF SHUNT ADJ 1.244V-18V 0.5% 100MA SOT-23"
 			(at 182.88 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -20787,7 +20870,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2910208"
+		(property "LCSC" "C47089429"
 			(at 182.88 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -20809,7 +20892,7 @@
 				)
 			)
 		)
-		(property "MPN" "CJ432"
+		(property "MPN" "CJ432E-N3A-ARG"
 			(at 182.88 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -21445,6 +21528,120 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener")
+		(at 210.82 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9803a59a-563a-422d-94ca-608a8be89661")
+		(property "Reference" "D4"
+			(at 213.36 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "H5VU10U"
+			(at 215.9 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 210.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C22395519.pdf"
+			(at 210.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS DIODE 5VWM 16VC 1CH UNIDIR 0.8PF DFN1006-2L ESD"
+			(at 210.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22395519"
+			(at 210.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "R+O"
+			(at 210.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H5VU10U"
+			(at 210.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "065c6ebc-fd69-408a-a982-d81099ba5585")
+		)
+		(pin "2"
+			(uuid "34c3b2a5-f3c0-4050-9e32-7e77d0ae1001")
+		)
+		(instances
+			(project "pro-micro-py32f071-v1"
+				(path "/bf2b89d1-25af-4288-bb52-a0794773c52f"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 88.9 27.94 0)
 		(unit 1)
@@ -21786,6 +21983,120 @@
 			(project "pro-micro-py32f071-v1"
 				(path "/bf2b89d1-25af-4288-bb52-a0794773c52f"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 205.74 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a754b6fa-afba-4ea2-acf2-cff4d495d268")
+		(property "Reference" "D2"
+			(at 200.66 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "H5VU10U"
+			(at 203.2 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 205.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C22395519.pdf"
+			(at 205.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS DIODE 5VWM 16VC 1CH UNIDIR 0.8PF DFN1006-2L ESD"
+			(at 205.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22395519"
+			(at 205.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "R+O"
+			(at 205.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H5VU10U"
+			(at 205.74 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8182df39-b129-4f63-beb2-cc57bde4ac01")
+		)
+		(pin "2"
+			(uuid "61acbff6-c0ce-4ea6-8103-d28bc230b5f6")
+		)
+		(instances
+			(project "pro-micro-py32f071-v1"
+				(path "/bf2b89d1-25af-4288-bb52-a0794773c52f"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -22241,7 +22552,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.1k"
+		(property "Value" "33k"
 			(at 175.26 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22263,7 +22574,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C25905.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25779.pdf"
 			(at 177.8 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -22274,7 +22585,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 5.1K OHM 1% 1/16W 0402 THICK FILM"
+		(property "Description" "RES 33K OHM 1% 1/16W 0402 THICK FILM"
 			(at 177.8 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -22285,7 +22596,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905"
+		(property "LCSC" "C25779"
 			(at 177.8 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -22307,7 +22618,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF5101TCE"
+		(property "MPN" "0402WGF3302TCE"
 			(at 177.8 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -23196,7 +23507,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.1k"
+		(property "Value" "22k"
 			(at 175.26 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23218,7 +23529,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C25905.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25768.pdf"
 			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -23229,7 +23540,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 5.1K OHM 1% 1/16W 0402 THICK FILM"
+		(property "Description" "RES 22K OHM 1% 1/16W 0402 THICK FILM"
 			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -23240,7 +23551,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905"
+		(property "LCSC" "C25768"
 			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -23262,7 +23573,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF5101TCE"
+		(property "MPN" "0402WGF2202TCE"
 			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -23566,7 +23877,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "330"
 			(at 153.67 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23587,7 +23898,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C11702.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25104.pdf"
 			(at 153.67 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -23598,7 +23909,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 1K OHM 1% 1/16W 0402 THICK FILM"
+		(property "Description" "RES 330 OHM 1% 1/16W 0402 THICK FILM"
 			(at 153.67 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -23609,7 +23920,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C25104"
 			(at 153.67 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -23631,7 +23942,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0402WGF3300TCE"
 			(at 153.67 111.76 0)
 			(hide yes)
 			(show_name no)

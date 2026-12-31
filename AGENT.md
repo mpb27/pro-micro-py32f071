@@ -28,19 +28,19 @@ Conventions, BOM decisions, part-selection rationale, and release procedures for
   - **1 µF 0402 (`C7`):** `C52923` (`CL05A105KA5NQNC`, Samsung Electro-Mechanics, 25 V X5R ±10%, **Basic**).
   - **10 µF 0805 (`C2`):** `C15850` (`CL21A106KAYNNNE`, Samsung Electro-Mechanics, 25 V X5R ±10%, **Basic**).
   - **10 pF 0402 (`C10`, `C11`):** `C32949` (`CL05C100JB5NNNC`, Samsung Electro-Mechanics, 50 V C0G/NP0 ±5%, **Basic**).
-  - **1 kΩ / 5.1 kΩ 0402:** UNI-ROYAL `C11702` (`0402WGF1001TCE`) and `C25905` (`0402WGF5101TCE`), both **Basic**.
-  - **68 Ω 0402 (`R1`, `R2`):** UNI-ROYAL `C25131` (`0402WGF680JTCE`, **Extended**) — no Basic 68 Ω 0402 resistor exists on JLCPCB.
+  - **1 kΩ (`R5`, `R9`, `R10`) / 5.1 kΩ (`R3`, `R4`, `R8`) 0402:** UNI-ROYAL `C11702` (`0402WGF1001TCE`) and `C25905` (`0402WGF5101TCE`), both **Basic**.
+  - **51 Ω 0402 (`R1`, `R2`):** UNI-ROYAL `C25125` (`0402WGF510JTCE`, **Preferred Extended**) — replaced 68 Ω (`C25131`, Extended) to eliminate a $3 fee.
+  - **330 Ω 0402 (`R11`):** UNI-ROYAL `C25104` (`0402WGF3300TCE`, **Basic**).
+  - **33 kΩ (`R7`, top) / 22 kΩ (`R6`, bottom) 0402:** UNI-ROYAL `C25779` (`0402WGF3302TCE`) and `C25768` (`0402WGF2202TCE`), both **Basic** — sets `CJ432E` to `3.110 V` at `56.5 µA` divider current.
 - **Exact MPN parts:** Keep schematic MPNs verbatim when available; flag sourcing issues instead of silently substituting.
   - **`U1` (`PY32F071C1BT6`):** Not present in LCSC/jlcsearch catalog; `LCSC` left blank (QFN-48 variant `PY32F071C1BU6TR` exists on LCSC). Still included in the JLCPCB BOM/CPL with blank LCSC for review.
 - **Pin headers (`J1`/`J3` 1×12, `J2` 1×05):**
   - Marked **DNP** (unpopulated, Pro Micro style).
   - Assigned standard 2.54 mm vertical male unshrouded reference headers with 6 mm mating post (`XFCN` `PZ254V-11-12P` / `C2840012` and `PZ254V-11-05P` / `C492404`).
-- **USB ESD diode (`D2`):**
-  - Original `SP0502BAJT` was obsolete/low-stock on LCSC (`SP0502BAJTG` / `C207262` had only 176 in stock).
-  - Replaced with **`TPSP0502BAJTG`** (`C19829474`, Tech Public, SOT-323, **unidirectional** 2-ch TVS/ESD, ~50 pF). Chosen intentionally for higher capacitance to assist with USB data-line filtering without adding extra capacitors.
-  - Note: `jlcsearch` metadata mislabeled `TPSP0502BAJTG` as bidirectional; `Description` in the schematic is corrected to `UNIDIR`.
-  - Documented low-capacitance alternate in `README.md`: `PESD5V0L2UU` (`C28646364`, Tech Public, SOT-323, ~0.35 pF).
-- **Shunt voltage reference (`U3`):** Currently `CJ432` (`C2910208`, JSCJ, SOT-23). Note: consider trying **`CJ431`** in a future revision if 2.5 V is acceptable, since it wouldn't need extra resistors.
+- **USB ESD diodes (`D2`, `D4`):** Replaced single SOT-323 `TPSP0502BAJTG` (`C19829474`, Extended) with two unidirectional **`H5VU10U`** DFN1006-2L (`Diode_SMD:D_SOD-882`) diodes (`C22395519`, R+O, **Preferred Extended**, 0.8 pF, 5 V `Vrwm`, 16 V clamp).
+- **USB clamping diode (`D1`):** Replaced `BAV70W` (`C68980`, Extended) with **`BAT54CW`** (`C22392482`, R+O, **Preferred Extended**, SOT-323 dual common-cathode Schottky) to clip USB D+/D− near 3.4 V with the 3.11 V shunt.
+- **Shunt voltage reference (`U3`):** **`CJ432E-N3A-ARG`** (`C47089429`, JSCJ, SOT-23, **Extended**, `Vref = 1.244 V ±0.5%`, `I_Kmin = 90 µA`). `CJ431` was rejected due to stability requirements; `CJ431` and `CJ432` share the same SOT-23 pinout. Set to **3.110 V** via `R7 = 33 kΩ` / `R6 = 22 kΩ` (**56.5 µA** divider current).
+- **Kept as-is (not changed during cost optimization):** `F1` (`0603L035/16XR`, `C7496628`), `LED2` (`KT-0603G`, `C12624`), `R5` (`1 kΩ`, `C11702`), and `U1` (`PY32F071C1BT6`, blank LCSC).
 - **USB-C receptacle (`J4`):** Kept `GT-USB-7010ASV` (`C2988369`, G-Switch); replaced generic `usb_type-c.zip` datasheet URL with `https://www.lcsc.com/datasheet/C2988369.pdf`.
 - **JST SH connector (`J5`):** Marked **DNP**; full LCSC ordering code `SM03B-SRSS-TB(LF)(SN)` (`C160403`, JST).
 
