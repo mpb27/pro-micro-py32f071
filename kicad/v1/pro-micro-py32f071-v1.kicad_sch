@@ -3051,6 +3051,262 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Graphic:Logo_Generic"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at -7.62 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Logo_Generic"
+				(at 0 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic logo symbol for attaching graphic/logo footprints to"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "logo placeholder"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Logo_Generic_1_1"
+				(rectangle
+					(start -7.62 2.54)
+					(end 7.62 -2.54)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 7.874 -2.794)
+					(end -7.874 2.794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Logo"
+					(at 0 1.27 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Graphic:Logo_Open_Hardware_Small"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#SYM"
+				(at 0 6.985 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Logo_Open_Hardware_Small"
+				(at 0 -5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Open Hardware logo, small"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Enable" "0"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Logo"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Logo_Open_Hardware_Small_0_1"
+				(polyline
+					(pts
+						(xy 3.3528 -4.3434) (xy 3.302 -4.318) (xy 3.175 -4.2418) (xy 2.9972 -4.1148) (xy 2.7686 -3.9624)
+						(xy 2.54 -3.81) (xy 2.3622 -3.7084) (xy 2.2352 -3.6068) (xy 2.1844 -3.5814) (xy 2.159 -3.6068)
+						(xy 2.0574 -3.6576) (xy 1.905 -3.7338) (xy 1.8034 -3.7846) (xy 1.6764 -3.8354) (xy 1.6002 -3.8354)
+						(xy 1.6002 -3.8354) (xy 1.5494 -3.7338) (xy 1.4732 -3.5306) (xy 1.3462 -3.302) (xy 1.2446 -3.0226)
+						(xy 1.1176 -2.7178) (xy 0.9652 -2.413) (xy 0.8636 -2.1082) (xy 0.7366 -1.8288) (xy 0.6604 -1.6256)
+						(xy 0.6096 -1.4732) (xy 0.5842 -1.397) (xy 0.5842 -1.397) (xy 0.6604 -1.3208) (xy 0.7874 -1.2446)
+						(xy 1.0414 -1.016) (xy 1.2954 -0.6858) (xy 1.4478 -0.3302) (xy 1.524 0.0762) (xy 1.4732 0.4572)
+						(xy 1.3208 0.8128) (xy 1.0668 1.143) (xy 0.762 1.3716) (xy 0.4064 1.524) (xy 0 1.5748) (xy -0.381 1.5494)
+						(xy -0.7366 1.397) (xy -1.0668 1.143) (xy -1.2192 0.9906) (xy -1.397 0.6604) (xy -1.524 0.3048)
+						(xy -1.524 0.2286) (xy -1.4986 -0.1778) (xy -1.397 -0.5334) (xy -1.1938 -0.8636) (xy -0.9144 -1.143)
+						(xy -0.8636 -1.1684) (xy -0.7366 -1.27) (xy -0.635 -1.3462) (xy -0.5842 -1.397) (xy -1.0668 -2.5908)
+						(xy -1.143 -2.794) (xy -1.2954 -3.1242) (xy -1.397 -3.4036) (xy -1.4986 -3.6322) (xy -1.5748 -3.7846)
+						(xy -1.6002 -3.8354) (xy -1.6002 -3.8354) (xy -1.651 -3.8354) (xy -1.7272 -3.81) (xy -1.905 -3.7338)
+						(xy -2.0066 -3.683) (xy -2.1336 -3.6068) (xy -2.2098 -3.5814) (xy -2.2606 -3.6068) (xy -2.3622 -3.683)
+						(xy -2.54 -3.81) (xy -2.7686 -3.9624) (xy -2.9718 -4.0894) (xy -3.1496 -4.2164) (xy -3.302 -4.318)
+						(xy -3.3528 -4.3434) (xy -3.3782 -4.3434) (xy -3.429 -4.318) (xy -3.5306 -4.2164) (xy -3.7084 -4.064)
+						(xy -3.937 -3.8354) (xy -3.9624 -3.81) (xy -4.1656 -3.6068) (xy -4.318 -3.4544) (xy -4.4196 -3.3274)
+						(xy -4.445 -3.2766) (xy -4.445 -3.2766) (xy -4.4196 -3.2258) (xy -4.318 -3.0734) (xy -4.2164 -2.8956)
+						(xy -4.064 -2.667) (xy -3.6576 -2.0828) (xy -3.8862 -1.5494) (xy -3.937 -1.3716) (xy -4.0386 -1.1684)
+						(xy -4.0894 -1.0414) (xy -4.1148 -0.9652) (xy -4.191 -0.9398) (xy -4.318 -0.9144) (xy -4.5466 -0.8636)
+						(xy -4.8006 -0.8128) (xy -5.0546 -0.7874) (xy -5.2578 -0.7366) (xy -5.4356 -0.7112) (xy -5.5118 -0.6858)
+						(xy -5.5118 -0.6858) (xy -5.5372 -0.635) (xy -5.5372 -0.5588) (xy -5.5372 -0.4318) (xy -5.5626 -0.2286)
+						(xy -5.5626 0.0762) (xy -5.5626 0.127) (xy -5.5372 0.4064) (xy -5.5372 0.635) (xy -5.5372 0.762)
+						(xy -5.5372 0.8382) (xy -5.5372 0.8382) (xy -5.461 0.8382) (xy -5.3086 0.889) (xy -5.08 0.9144)
+						(xy -4.826 0.9652) (xy -4.8006 0.9906) (xy -4.5466 1.0414) (xy -4.318 1.0668) (xy -4.1656 1.1176)
+						(xy -4.0894 1.143) (xy -4.0894 1.143) (xy -4.0386 1.2446) (xy -3.9624 1.4224) (xy -3.8608 1.6256)
+						(xy -3.7846 1.8288) (xy -3.7084 2.0066) (xy -3.6576 2.159) (xy -3.6322 2.2098) (xy -3.6322 2.2098)
+						(xy -3.683 2.286) (xy -3.7592 2.413) (xy -3.8862 2.5908) (xy -4.064 2.8194) (xy -4.064 2.8448)
+						(xy -4.2164 3.0734) (xy -4.3434 3.2512) (xy -4.4196 3.3782) (xy -4.445 3.4544) (xy -4.445 3.4544)
+						(xy -4.3942 3.5052) (xy -4.2926 3.6322) (xy -4.1148 3.81) (xy -3.937 4.0132) (xy -3.8608 4.064)
+						(xy -3.6576 4.2926) (xy -3.5052 4.4196) (xy -3.4036 4.4958) (xy -3.3528 4.5212) (xy -3.3528 4.5212)
+						(xy -3.302 4.4704) (xy -3.1496 4.3688) (xy -2.9718 4.2418) (xy -2.7432 4.0894) (xy -2.7178 4.0894)
+						(xy -2.4892 3.937) (xy -2.3114 3.81) (xy -2.1844 3.7084) (xy -2.1336 3.683) (xy -2.1082 3.683)
+						(xy -2.032 3.7084) (xy -1.8542 3.7592) (xy -1.6764 3.8354) (xy -1.4732 3.937) (xy -1.27 4.0132)
+						(xy -1.143 4.064) (xy -1.0668 4.1148) (xy -1.0668 4.1148) (xy -1.0414 4.191) (xy -1.016 4.3434)
+						(xy -0.9652 4.572) (xy -0.9144 4.8514) (xy -0.889 4.9022) (xy -0.8382 5.1562) (xy -0.8128 5.3848)
+						(xy -0.7874 5.5372) (xy -0.762 5.588) (xy -0.7112 5.6134) (xy -0.5842 5.6134) (xy -0.4064 5.6134)
+						(xy -0.1524 5.6134) (xy 0.0762 5.6134) (xy 0.3302 5.6134) (xy 0.5334 5.6134) (xy 0.6858 5.588)
+						(xy 0.7366 5.588) (xy 0.7366 5.588) (xy 0.762 5.5118) (xy 0.8128 5.334) (xy 0.8382 5.1054) (xy 0.9144 4.826)
+						(xy 0.9144 4.7752) (xy 0.9652 4.5212) (xy 1.016 4.2926) (xy 1.0414 4.1402) (xy 1.0668 4.0894)
+						(xy 1.0668 4.0894) (xy 1.1938 4.0386) (xy 1.3716 3.9624) (xy 1.5748 3.8608) (xy 2.0828 3.6576)
+						(xy 2.7178 4.0894) (xy 2.7686 4.1402) (xy 2.9972 4.2926) (xy 3.175 4.4196) (xy 3.302 4.4958) (xy 3.3782 4.5212)
+						(xy 3.3782 4.5212) (xy 3.429 4.4704) (xy 3.556 4.3434) (xy 3.7338 4.191) (xy 3.9116 3.9878) (xy 4.064 3.8354)
+						(xy 4.2418 3.6576) (xy 4.3434 3.556) (xy 4.4196 3.4798) (xy 4.4196 3.429) (xy 4.4196 3.4036) (xy 4.3942 3.3274)
+						(xy 4.2926 3.2004) (xy 4.1656 2.9972) (xy 4.0132 2.794) (xy 3.8862 2.5908) (xy 3.7592 2.3876)
+						(xy 3.6576 2.2352) (xy 3.6322 2.159) (xy 3.6322 2.1336) (xy 3.683 2.0066) (xy 3.7592 1.8288) (xy 3.8608 1.6002)
+						(xy 4.064 1.1176) (xy 4.3942 1.0414) (xy 4.5974 1.016) (xy 4.8768 0.9652) (xy 5.1308 0.9144) (xy 5.5372 0.8382)
+						(xy 5.5626 -0.6604) (xy 5.4864 -0.6858) (xy 5.4356 -0.6858) (xy 5.2832 -0.7366) (xy 5.0546 -0.762)
+						(xy 4.8006 -0.8128) (xy 4.5974 -0.8636) (xy 4.3688 -0.9144) (xy 4.2164 -0.9398) (xy 4.1402 -0.9398)
+						(xy 4.1148 -0.9652) (xy 4.064 -1.0668) (xy 3.9878 -1.2446) (xy 3.9116 -1.4478) (xy 3.81 -1.651)
+						(xy 3.7338 -1.8542) (xy 3.683 -2.0066) (xy 3.6576 -2.0828) (xy 3.683 -2.1336) (xy 3.7846 -2.2606)
+						(xy 3.8862 -2.4638) (xy 4.0386 -2.667) (xy 4.191 -2.8956) (xy 4.318 -3.0734) (xy 4.3942 -3.2004)
+						(xy 4.445 -3.2766) (xy 4.4196 -3.3274) (xy 4.3434 -3.429) (xy 4.1656 -3.5814) (xy 3.937 -3.8354)
+						(xy 3.8862 -3.8608) (xy 3.683 -4.064) (xy 3.5306 -4.2164) (xy 3.4036 -4.318) (xy 3.3528 -4.3434)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MCU_Puya_F071:PY32F071C1BT6"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -6499,8 +6755,44 @@
 		(uuid "f9df626c-2606-45f1-a2b5-eb79d5be000b")
 	)
 	(no_connect
+		(at 139.7 99.06)
+		(uuid "012c522c-ae0d-4d1c-809d-be454c23b419")
+	)
+	(no_connect
+		(at 139.7 76.2)
+		(uuid "06223ca4-083f-4af6-b38d-5ccb60a47a98")
+	)
+	(no_connect
+		(at 93.98 119.38)
+		(uuid "1d27b081-8715-4788-a36f-f455b49fcdf2")
+	)
+	(no_connect
 		(at 231.14 104.14)
 		(uuid "261eb708-78a5-44b9-a3b4-3d26d791d389")
+	)
+	(no_connect
+		(at 93.98 109.22)
+		(uuid "3e689283-00ae-40c1-a0a2-063d9ce9edb1")
+	)
+	(no_connect
+		(at 139.7 93.98)
+		(uuid "5e8d05e6-e23d-4ed5-9728-95f260a58d6b")
+	)
+	(no_connect
+		(at 93.98 111.76)
+		(uuid "7dcbfc42-6630-422c-acfb-dce5bd22d833")
+	)
+	(no_connect
+		(at 93.98 116.84)
+		(uuid "86c65285-f29c-4a74-9c62-4ed8fb2f0d6c")
+	)
+	(no_connect
+		(at 93.98 91.44)
+		(uuid "c42a6f36-b458-4cf1-b817-8fb4dd5d6071")
+	)
+	(no_connect
+		(at 139.7 104.14)
+		(uuid "c5468958-97a9-4db6-bc7c-856b4739ec8d")
 	)
 	(no_connect
 		(at 231.14 101.6)
@@ -6568,16 +6860,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 91.44) (xy 93.98 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "058bafe2-72d7-4b9f-a3d4-83d570195394")
-	)
-	(wire
-		(pts
 			(xy 45.72 73.66) (xy 45.72 78.74)
 		)
 		(stroke
@@ -6608,7 +6890,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 172.72) (xy 213.36 168.91)
+			(xy 170.18 170.18) (xy 170.18 166.37)
 		)
 		(stroke
 			(width 0)
@@ -6818,16 +7100,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 76.2) (xy 152.4 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fbe3a9c-7644-4003-9015-f3f10d40c135")
-	)
-	(wire
-		(pts
 			(xy 139.7 55.88) (xy 152.4 55.88)
 		)
 		(stroke
@@ -6858,7 +7130,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 168.91) (xy 238.76 172.72)
+			(xy 195.58 166.37) (xy 195.58 170.18)
 		)
 		(stroke
 			(width 0)
@@ -6918,7 +7190,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 172.72) (xy 213.36 172.72)
+			(xy 182.88 170.18) (xy 170.18 170.18)
 		)
 		(stroke
 			(width 0)
@@ -6995,16 +7267,6 @@
 			(type default)
 		)
 		(uuid "47641a2b-6a24-4fc2-a537-17e8c5429c92")
-	)
-	(wire
-		(pts
-			(xy 81.28 116.84) (xy 93.98 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "477414ce-69f4-4c79-83ff-515829d089b1")
 	)
 	(wire
 		(pts
@@ -7598,16 +7860,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 119.38) (xy 93.98 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a79f740e-3ca5-46c4-b8b7-754988f37a9d")
-	)
-	(wire
-		(pts
 			(xy 177.8 29.21) (xy 193.04 29.21)
 		)
 		(stroke
@@ -7748,7 +8000,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 160.02) (xy 213.36 161.29)
+			(xy 170.18 157.48) (xy 170.18 158.75)
 		)
 		(stroke
 			(width 0)
@@ -7838,7 +8090,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 172.72) (xy 251.46 172.72)
+			(xy 195.58 170.18) (xy 208.28 170.18)
 		)
 		(stroke
 			(width 0)
@@ -8128,7 +8380,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 160.02) (xy 238.76 161.29)
+			(xy 195.58 157.48) (xy 195.58 158.75)
 		)
 		(stroke
 			(width 0)
@@ -17078,7 +17330,7 @@
 		(uuid "4856b4cd-fa8c-44cc-946e-0087a4bd0bee")
 	)
 	(label "D30_TX_LED"
-		(at 251.46 172.72 180)
+		(at 208.28 170.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17288,7 +17540,7 @@
 		(uuid "8f35ded8-2d58-4865-8ad9-0ea153a6fb62")
 	)
 	(label "D17_RX_LED"
-		(at 226.06 172.72 180)
+		(at 182.88 170.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18177,6 +18429,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Graphic:Logo_Generic")
+		(at 269.24 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "12adae9b-6770-4e34-baa2-89165f1a014c")
+		(property "Reference" "LOGO1"
+			(at 266.7 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OSHW-Logo_5.7x6mm_SilkScreen"
+			(at 278.13 158.7499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Symbol:OSHW-Logo_5.7x6mm_SilkScreen"
+			(at 269.24 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic logo symbol for attaching graphic/logo footprints to"
+			(at 269.24 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "pro-micro-py32f071-v1"
+				(path "/bf2b89d1-25af-4288-bb52-a0794773c52f"
+					(reference "LOGO1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 55.88 55.88 0)
 		(unit 1)
@@ -18249,6 +18577,93 @@
 			(project "pro-micro-py32f071-v1"
 				(path "/bf2b89d1-25af-4288-bb52-a0794773c52f"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Graphic:Logo_Open_Hardware_Small")
+		(at 269.24 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e1f33fa-d9a9-4b16-880f-4b82b8eb2eb5")
+		(property "Reference" "LOGO2"
+			(at 269.24 163.195 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Logo_Open_Hardware_Small"
+			(at 269.24 175.895 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Symbol:OSHW-Logo_5.7x6mm_SilkScreen"
+			(at 269.24 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Open Hardware logo, small"
+			(at 269.24 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Enable" "0"
+			(at 269.24 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "pro-micro-py32f071-v1"
+				(path "/bf2b89d1-25af-4288-bb52-a0794773c52f"
+					(reference "LOGO2")
 					(unit 1)
 				)
 			)
@@ -18678,7 +19093,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+		(property "Value" "GT-USB-7010ASV"
 			(at 236.22 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18784,7 +19199,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 213.36 165.1 180)
+		(at 170.18 162.56 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18795,7 +19210,7 @@
 		(fields_autoplaced yes)
 		(uuid "3be3b593-fb3f-48e8-b4bc-45b88c221ccd")
 		(property "Reference" "R9"
-			(at 215.9 163.8299 0)
+			(at 172.72 161.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18805,8 +19220,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "5.1k"
-			(at 215.9 166.3699 0)
+		(property "Value" "1k"
+			(at 172.72 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18817,7 +19232,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0402_1005Metric"
-			(at 215.138 165.1 90)
+			(at 171.958 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18828,7 +19243,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 165.1 0)
+			(at 170.18 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18839,7 +19254,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 213.36 165.1 0)
+			(at 170.18 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19592,7 +20007,7 @@
 	)
 	(symbol
 		(lib_id "PCM_LED_AKL:LED_0603_Green")
-		(at 238.76 156.21 270)
+		(at 195.58 153.67 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19603,7 +20018,7 @@
 		(fields_autoplaced yes)
 		(uuid "87202f46-a1ce-4f72-a960-707b45fa170f")
 		(property "Reference" "LED2"
-			(at 243.84 154.9399 90)
+			(at 200.66 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19614,7 +20029,7 @@
 			)
 		)
 		(property "Value" "KT-0603G"
-			(at 243.84 157.4799 90)
+			(at 200.66 154.9399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19625,7 +20040,7 @@
 			)
 		)
 		(property "Footprint" "PCM_LED_SMD_AKL:LED_0603_1608Metric"
-			(at 238.76 156.21 0)
+			(at 195.58 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19636,7 +20051,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 156.21 0)
+			(at 195.58 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19647,7 +20062,7 @@
 			)
 		)
 		(property "Description" "Green SMD LED, 0603, Alternate KiCad Library"
-			(at 238.76 156.21 0)
+			(at 195.58 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20181,7 +20596,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 213.36 152.4 0)
+		(at 170.18 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20191,7 +20606,7 @@
 		(dnp no)
 		(uuid "a306da3d-9e50-4acd-92e2-2299bd15a245")
 		(property "Reference" "#PWR018"
-			(at 213.36 156.21 0)
+			(at 170.18 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20202,7 +20617,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 213.36 148.59 0)
+			(at 170.18 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20212,7 +20627,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 213.36 152.4 0)
+			(at 170.18 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20223,7 +20638,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 152.4 0)
+			(at 170.18 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20234,7 +20649,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 213.36 152.4 0)
+			(at 170.18 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20258,7 +20673,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 238.76 152.4 0)
+		(at 195.58 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20268,7 +20683,7 @@
 		(dnp no)
 		(uuid "a412e934-9571-4bbc-a06d-fe39316d58b7")
 		(property "Reference" "#PWR017"
-			(at 238.76 156.21 0)
+			(at 195.58 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20279,7 +20694,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 238.76 148.59 0)
+			(at 195.58 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20289,7 +20704,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 152.4 0)
+			(at 195.58 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20300,7 +20715,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 152.4 0)
+			(at 195.58 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20311,7 +20726,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 238.76 152.4 0)
+			(at 195.58 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21502,7 +21917,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 238.76 165.1 180)
+		(at 195.58 162.56 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21513,29 +21928,29 @@
 		(fields_autoplaced yes)
 		(uuid "dec8bd26-9f38-430c-8d16-f0bf6234378a")
 		(property "Reference" "R10"
-			(at 236.22 163.8299 0)
+			(at 198.12 161.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "5.1k"
-			(at 236.22 166.3699 0)
+		(property "Value" "1k"
+			(at 198.12 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0402_1005Metric"
-			(at 240.538 165.1 90)
+			(at 197.358 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21546,7 +21961,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 165.1 0)
+			(at 195.58 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21557,7 +21972,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 238.76 165.1 0)
+			(at 195.58 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21594,7 +22009,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5a014ce-5b49-4383-adab-3d1844909635")
-		(property "Reference" "Y2"
+		(property "Reference" "Y1"
 			(at 54.61 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21684,7 +22099,7 @@
 		(instances
 			(project "pro-micro-py32f071-v1"
 				(path "/bf2b89d1-25af-4288-bb52-a0794773c52f"
-					(reference "Y2")
+					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -21772,7 +22187,7 @@
 	)
 	(symbol
 		(lib_id "PCM_LED_AKL:LED_0603_Yellow")
-		(at 213.36 156.21 270)
+		(at 170.18 153.67 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21783,7 +22198,7 @@
 		(fields_autoplaced yes)
 		(uuid "fbde2d0a-84ea-4676-9516-cd23db5369ce")
 		(property "Reference" "LED1"
-			(at 218.44 154.9399 90)
+			(at 175.26 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21794,7 +22209,7 @@
 			)
 		)
 		(property "Value" "NCD0603Y2"
-			(at 218.44 157.4799 90)
+			(at 175.26 154.9399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21805,7 +22220,7 @@
 			)
 		)
 		(property "Footprint" "PCM_LED_SMD_AKL:LED_0603_1608Metric"
-			(at 213.36 156.21 0)
+			(at 170.18 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21816,7 +22231,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 156.21 0)
+			(at 170.18 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21827,7 +22242,7 @@
 			)
 		)
 		(property "Description" "Yellow SMD LED, 0603, Alternate KiCad Library"
-			(at 213.36 156.21 0)
+			(at 170.18 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
