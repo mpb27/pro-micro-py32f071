@@ -153,6 +153,10 @@ model-step: mkdir-out
 pinout: image-top
     python3 "{{scripts}}/make_pinout.py" "{{img_top}}" "{{pinout_out}}"
 
+# Compare two Gerber ZIP archives for physical differences (ignores metadata/timestamps/order)
+diff-gerbers old new:
+    python3 "{{scripts}}/diff_gerbers.py" "{{old}}" "{{new}}"
+
 # Verify JLCPCB BOM and CPL contain the exact same designators with no hyphenated ranges
 verify:
     #!/usr/bin/env python3
