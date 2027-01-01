@@ -1,0 +1,173 @@
+# Pro Micro PY32F071 — Release Artifact Generator
+#
+# Run from the `release/` directory (or pass `-f release/Justfile`):
+#   just --list         # show all available recipes
+#   just all            # regenerate every v1 release artifact
+#   just schematic      # regenerate schematic PDF only
+#   just gerbers        # regenerate JLCPCB Gerbers ZIP only
+#   just bom-jlcpcb     # regenerate JLCPCB BOM CSV only
+#   just cpl-jlcpcb     # regenerate JLCPCB CPL CSV only
+#   just images         # regenerate top, bottom, and isometric PCB PNGs
+#   just model-step     # regenerate STEP 3D model
+#   just pinout         # regenerate SparkFun-style pinout diagram
+#
+# Helper scripts live in `release/scripts/`.
+
+set shell := ["bash", "-euo", "pipefail", "-c"]
+
+# Project version and paths (relative to this Justfile)
+version := "1"
+prefix  := "Pro Micro PY32F071"
+kicad_dir := "../kicad/v" + version
+out_dir   := "v" + version
+scripts   := "scripts"
+
+sch := kicad_dir + "/pro-micro-py32f071-v" + version + ".kicad_sch"
+pcb := kicad_dir + "/pro-micro-py32f071-v" + version + ".kicad_pcb"
+
+# Output file paths
+pdf_out       := out_dir + "/" + prefix + " - Schematic - V" + version + ".pdf"
+gerbers_zip   := out_dir + "/" + prefix + " - Gerbers - V" + version + ".zip"
+bom_jlcpcb    := out_dir + "/" + prefix + " - BOM - JLCPCB - V" + version + ".csv"
+cpl_jlcpcb    := out_dir + "/" + prefix + " - CPL - JLCPCB - V" + version + ".csv"
+bom_working   := kicad_dir + "/output/bom.csv"
+step_out      := out_dir + "/" + prefix + " - 3D Model - V" + version + ".step"
+img_top       := out_dir + "/" + prefix + " - Image Top - V" + version + ".png"
+img_bottom    := out_dir + "/" + prefix + " - Image Bottom - V" + version + ".png"
+img_isometric := out_dir + "/" + prefix + " - Image Isometric - V" + version + ".png"
+pinout_out    := out_dir + "/" + prefix + " - Pinout - V" + version + ".png"
+
+# Default recipe: list available commands
+[private]
+default:
+    @just --list
+
+# Regenerate all release artifacts and verify BOM/CPL designator parity
+all: check-unlock schematic gerbers bom-working bom-jlcpcb cpl-jlcpcb images model-step pinout verify
+
+# Ensure the KiCad project is not currently open/locked
+[private]
+check-unlock:
+    @if compgen -G "{{kicad_dir}}/~*.lck" > /dev/null; then \
+        echo "Warning: KiCad lock file detected in {{kicad_dir}}. Close KiCad if edits are pending."; \
+    fi
+
+# Ensure output directory exists
+[private]
+mkdir-out:
+    @mkdir -p "{{out_dir}}"
+
+# Export schematic PDF
+schematic: mkdir-out
+    kicad-cli sch export pdf \
+        -o "{{pdf_out}}" \
+        "{{sch}}"
+
+# Export 4-layer JLCPCB Gerbers + separate PTH/NPTH Excellon drills into a single ZIP
+gerbers: mkdir-out
+    #!/usr/bin/env bash
+    set -euo pipefail
+    tmp="$(mktemp -d)"
+    trap 'rm -rf "$tmp"' EXIT
+    kicad-cli pcb export gerbers \
+        --layers "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste,Edge.Cuts" \
+        --subtract-soldermask \
+        --use-drill-file-origin \
+        -o "$tmp/" \
+        "{{pcb}}"
+    kicad-cli pcb export drill \
+        --format excellon \
+        --drill-origin absolute \
+        --excellon-units mm \
+        --excellon-separate-th \
+        --generate-map \
+        --map-format gerberx2 \
+        -o "$tmp/" \
+        "{{pcb}}"
+    rm -f "{{gerbers_zip}}"
+    (cd "$tmp" && zip -q -r "{{justfile_directory()}}/{{gerbers_zip}}" .)
+    echo "Created {{gerbers_zip}}"
+
+# Export full working BOM CSV (includes DNP column; excludes in_bom=no logos)
+bom-working:
+    @mkdir -p "{{kicad_dir}}/output"
+    kicad-cli sch export bom \
+        --fields 'Reference,Value,Footprint,${QUANTITY},Description,Manufacturer,MPN,LCSC,Datasheet,${DNP}' \
+        --labels 'Refs,Value,Footprint,Qty,Description,Manufacturer,MPN,LCSC,Datasheet,DNP' \
+        --group-by 'Value,Footprint,MPN,LCSC' \
+        -o "{{bom_working}}" \
+        "{{sch}}"
+
+# Export JLCPCB BOM CSV directly from KiCad (no Python post-processing).
+bom-jlcpcb: mkdir-out
+    # `--ref-range-delimiter ""` is required because JLCPCB rejects hyphenated ranges like C4-C6.
+    kicad-cli sch export bom \
+        --fields 'Value,Reference,Footprint,LCSC' \
+        --labels 'Comment,Designator,Footprint,LCSC Part #' \
+        --group-by 'Value,Footprint,LCSC' \
+        --ref-range-delimiter "" \
+        --exclude-dnp \
+        -o "{{bom_jlcpcb}}" \
+        "{{sch}}"
+
+# Export JLCPCB CPL CSV from KiCad position data with DNP filtering and verified rotation offsets
+cpl-jlcpcb: mkdir-out
+    #!/usr/bin/env bash
+    set -euo pipefail
+    tmp="$(mktemp)"
+    trap 'rm -f "$tmp"' EXIT
+    kicad-cli pcb export pos \
+        --format csv \
+        --units mm \
+        --side both \
+        --use-drill-file-origin \
+        -o "$tmp" \
+        "{{pcb}}"
+    python3 "{{scripts}}/make_cpl_jlcpcb.py" "$tmp" "{{cpl_jlcpcb}}"
+
+# Render shadow-free ray-traced top view (DNP components enabled via 3d_viewer.json)
+image-top: mkdir-out
+    python3 "{{scripts}}/render_3d_no_shadows.py" top "{{pcb}}" "{{img_top}}"
+
+# Render shadow-free ray-traced bottom view (DNP components enabled via 3d_viewer.json)
+image-bottom: mkdir-out
+    python3 "{{scripts}}/render_3d_no_shadows.py" bottom "{{pcb}}" "{{img_bottom}}"
+
+# Render shadow-free ray-traced isometric perspective view
+image-isometric: mkdir-out
+    python3 "{{scripts}}/render_3d_no_shadows.py" isometric "{{pcb}}" "{{img_isometric}}"
+
+# Render all three PCB views
+images: image-top image-bottom image-isometric
+
+# Export 3D STEP model (includes DNP headers/JST for mechanical clearance and module reuse)
+model-step: mkdir-out
+    kicad-cli pcb export step \
+        --force \
+        --subst-models \
+        --grid-origin \
+        -o "{{step_out}}" \
+        "{{pcb}}"
+
+# Generate SparkFun-style pinout diagram from the top PCB render
+pinout: image-top
+    python3 "{{scripts}}/make_pinout.py" "{{img_top}}" "{{pinout_out}}"
+
+# Verify JLCPCB BOM and CPL contain the exact same designators with no hyphenated ranges
+verify:
+    #!/usr/bin/env python3
+    import csv, sys
+    bom_refs, cpl_refs = set(), set()
+    with open("{{bom_jlcpcb}}", newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            for ref in row["Designator"].split(","):
+                ref = ref.strip()
+                if "-" in ref:
+                    sys.exit(f"ERROR: Hyphenated range found in BOM: {ref}")
+                bom_refs.add(ref)
+    with open("{{cpl_jlcpcb}}", newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            cpl_refs.add(row["Designator"].strip())
+    if bom_refs != cpl_refs:
+        sys.exit(f"ERROR: BOM/CPL mismatch! BOM-only={bom_refs - cpl_refs}, CPL-only={cpl_refs - bom_refs}")
+    print(f"OK: BOM and CPL match ({len(bom_refs)} designators, no hyphenated ranges)")
