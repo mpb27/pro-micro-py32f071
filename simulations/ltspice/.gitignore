@@ -1,0 +1,12 @@
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+
+# LTspice
+**/*.net
+**/*.log
+**/*.raw
+**/*.op.raw
+
+

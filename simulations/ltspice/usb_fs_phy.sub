@@ -1,0 +1,39 @@
+* USB Full-Speed Host/Device Tri-State Transceiver Model
+* The PWL control files use 1.0V for logic high and 0V for logic low.
+* Select a generated PWL set in the parent netlist, then include this model:
+* .include "usb_pwl_out_data0_ack\usb_fs_pwl_sources.inc"
+* .include "usb_fs_phy.sub"
+* XUSB DP_HOST DM_HOST DP_DEVICE DM_DEVICE USB_FS_PHY VCC_HOST=3.3 VCC_DEVICE=3.3 RS_HOST=33 RS_DEVICE=33
+* Supply and enabled output-resistance parameters are independent per side; RS is in ohms.
+.subckt USB_FS_PHY DP_HOST DM_HOST DP_DEVICE DM_DEVICE PARAMS: VCC_HOST=3.3 VCC_DEVICE=3.3 RS_HOST=33 RS_DEVICE=33
+
+* Internal host and device supply sources
+V_HOST_SUPPLY HOST_VCC 0 {VCC_HOST}
+V_DEVICE_SUPPLY DEVICE_VCC 0 {VCC_DEVICE}
+
+* Integrated USB Full-Speed line terminations
+R_HOST_DP_PULLDOWN DP_HOST 0 15k
+R_HOST_DM_PULLDOWN DM_HOST 0 15k
+R_DEVICE_DP_PULLUP DEVICE_VCC DP_DEVICE 1.5k
+
+* Load independent host/device D+, D-, and output-enable PWL controls
+X_STIM H_DP_DATA H_DM_DATA H_OE_DATA D_DP_DATA D_DM_DATA D_OE_DATA USB_FS_PWL_INPUTS
+* Host and device outputs are independent; join them externally if sharing a bus.
+X_HOST H_DP_DATA H_DM_DATA H_OE_DATA HOST_VCC DP_HOST DM_HOST USB_FS_DRIVER RS={RS_HOST}
+X_DEVICE D_DP_DATA D_DM_DATA D_OE_DATA DEVICE_VCC DP_DEVICE DM_DEVICE USB_FS_DRIVER RS={RS_DEVICE}
+.ends USB_FS_PHY
+
+.subckt USB_FS_DRIVER DP_DATA DM_DATA OE VCC DP_PIN DM_PIN PARAMS: RS=33
+* Smoothly vary output resistance from 100Meg (disabled) to RS (enabled).
+* LTspice reevaluates the node-dependent resistance expression during transient analysis.
+R_DP DP_PIN DP_INT R=100Meg+(RS-100Meg)*0.5*(1+tanh((V(OE)-0.5)/0.05))
+B_DP DP_INT 0 V=V(DP_DATA)*V(VCC)
+
+R_DM DM_PIN DM_INT R=100Meg+(RS-100Meg)*0.5*(1+tanh((V(OE)-0.5)/0.05))
+B_DM DM_INT 0 V=V(DM_DATA)*V(VCC)
+
+* Alternative: LTspice voltage-controlled switches with smooth Vh (< 0).
+* S_DP DP_PIN DP_INT OE 0 SW_OE
+* S_DM DM_PIN DM_INT OE 0 SW_OE
+* .model SW_OE SW(Vt=0.5 Vh=-0.05 Ron=33 Roff=100Meg)
+.ends USB_FS_DRIVER
