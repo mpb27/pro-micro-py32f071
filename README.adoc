@@ -1,0 +1,191 @@
+= pro-micro-py32f071
+
+WARNING: This hardware design has not been tested yet.
+
+Pro Micro-footprint PY32F071 dev board with USB-C, SWD header, and KiCad source files.
+
+== BOM
+
+[cols="1,2,1,3,3,2", options="header"]
+|===
+| # | Refs | Qty | MPN | Manufacturer | LCSC
+
+.2+| 1
+.2+| C1, C4–C6
+.2+| 4
+| CL05B104KO5NNNC | Samsung Electro-Mechanics | C1525
+3+| CAP CER 0.1UF 16V 10% X7R 0402 MLCC
+
+.2+| 2
+.2+| C2
+.2+| 1
+| CL21A106KAYNNNE | Samsung Electro-Mechanics | C15850
+3+| CAP CER 10UF 25V 10% X5R 0805 MLCC
+
+.2+| 3
+.2+| C7
+.2+| 1
+| CL10A226MQ8NRNC | Samsung Electro-Mechanics | C59461
+3+| CAP CER 22UF 6.3V 20% X5R 0603 MLCC
+
+.2+| 4
+.2+| C10, C11
+.2+| 2
+| CL05C100JB5NNNC | Samsung Electro-Mechanics | C32949
+3+| CAP CER 10PF 50V 5% C0G/NP0 0402 MLCC
+
+.2+| 5
+.2+| D1
+.2+| 1
+| BAT54CW | R+O | C22392482
+3+| DIODE ARRAY SCHOTTKY 30V 200MA COMMON CATHODE SOT-323
+
+.2+| 6
+.2+| D2, D4
+.2+| 2
+| H5VU10U | R+O | C22395519
+3+| TVS DIODE 5VWM 16VC 1CH UNIDIR 0.8PF DFN1006-2L ESD
+
+.2+| 7
+.2+| D3
+.2+| 1
+| B5817WS | Hongjiacheng | C7420329
+3+| DIODE SCHOTTKY 20V 1A 450MV SOD-323
+
+.2+| 8
+.2+| F1
+.2+| 1
+| 0603L035/16XR | LUTE | C7496628
+3+| PTC RESET FUSE 16V 350MA IH 750MA IT 0603 PPTC
+
+.2+| 9
+.2+| J1, J3
+.2+| 2
+| PZ254V-11-12P | XFCN | C2840012
+3+| CONN HEADER VERT 12POS 2.54MM MALE 6MM POST THT
+
+.2+| 10
+.2+| J2
+.2+| 1
+| PZ254V-11-05P | XFCN | C492404
+3+| CONN HEADER VERT 5POS 2.54MM MALE 6MM POST THT
+
+.2+| 11
+.2+| J4
+.2+| 1
+| GT-USB-7010ASV | G-Switch | C2988369
+3+| CONN RCPT USB2.0 TYPE-C 16POS R/A SMD
+
+.2+| 12
+.2+| J5
+.2+| 1
+| SM03B-SRSS-TB(LF)(SN) | JST | C160403
+3+| CONN HEADER R/A 3POS 1MM SH SHROUDED SMD
+
+.2+| 13
+.2+| LED1
+.2+| 1
+| NCD0603Y2 | NationStar | C89811
+3+| LED YELLOW 595NM 2.6V 25MA 0603 SMD
+
+.2+| 14
+.2+| LED2
+.2+| 1
+| KT-0603G | Hubei KENTO | C12624
+3+| LED GREEN 525NM 3.1V 5MA WATER CLEAR 0603 SMD
+
+.2+| 15
+.2+| LED3
+.2+| 1
+| KT-0603R | Hubei KENTO | C2286
+3+| LED RED 645NM 2.4V 20MA WATER CLEAR 0603 SMD
+
+.2+| 16
+.2+| R1, R2
+.2+| 2
+| 0402WGF750JTCE | UNI-ROYAL | C25133
+3+| RES 75 OHM 1% 1/16W 0402 THICK FILM
+
+.2+| 17
+.2+| R3–R5, R8–R11
+.2+| 7
+| 0402WGF5101TCE | UNI-ROYAL | C25905
+3+| RES 5.1K OHM 1% 1/16W 0402 THICK FILM
+
+.2+| 18
+.2+| R6
+.2+| 1
+| 0402WGF2002TCE | UNI-ROYAL | C25765
+3+| RES 20K OHM 1% 1/16W 0402 THICK FILM
+
+.2+| 19
+.2+| R7
+.2+| 1
+| 0402WGF2702TCE | UNI-ROYAL | C25771
+3+| RES 27K OHM 1% 1/16W 0402 THICK FILM
+
+.2+| 20
+.2+| R12
+.2+| 1
+| 0402WGF3300TCE | UNI-ROYAL | C25104
+3+| RES 330 OHM 1% 1/16W 0402 THICK FILM
+
+.2+| 21
+.2+| R13
+.2+| 1
+| 0402WGF100KTCE | UNI-ROYAL | C25086
+3+| RES 1 OHM 1% 1/16W 0402 THICK FILM
+
+.2+| 22
+.2+| SW1, SW2
+.2+| 2
+| TS-1088-AR02016 | XUNPU | C720477
+3+| SWITCH TACTILE SPST-NO 50MA 12V 3.9X3MM SMD
+
+.2+| 23
+.2+| U1
+.2+| 1
+| PY32F071C1BT6 | Puya Semiconductor | —
+3+| IC MCU 32BIT 128KB FLASH 16KB SRAM 72MHZ LQFP-48 ARM CORTEX-M0+
+
+.2+| 24
+.2+| U3
+.2+| 1
+| CJ432E-N3A-ARG | JSCJ | C47089429
+3+| IC VREF SHUNT ADJ 1.244V-18V 0.5% 100MA SOT-23
+
+.2+| 25
+.2+| Y1
+.2+| 1
+| X322516MLB4SI | YXC | C13738
+3+| CRYSTAL 16.0000MHZ 9PF 10PPM SMD3225-4P
+|===
+
+== BOM Notes
+
+[format=dsv, separator=;, options="header"]
+|===
+Refs;Note
+D1;Clips USB D+/D− to ~3.2–3.4 V with the U3 shunt reference
+J1, J3;Marked *DNP* (reference 2.54 mm vertical male header, 6 mm post)
+J2;Marked *DNP* (reference 2.54 mm vertical male header, 6 mm post)
+J5;Marked *DNP* (JST SH 3-pin 1.0 mm R/A shrouded header, SMD)
+U1;Not in LCSC/jlcsearch catalog (using LQFP-48 sibling `PY32F072` which has CAN)
+U3;`Vref = 1.244 V ±0.5%`, `I_Kmin = 90 µA` (~2.92 V with `R6 = 20k`, `R7 = 27k`)
+|===
+
+=== Alternate Parts
+
+* *D2,D4 (`TPSP0502BAJTG`, LCSC `C19829474`, Tech Public):* Earlier design used SC-90 TVS which as primarly chosen for higher capacitance (~50 pF) to assist with USB data-line filtering without extra capacitors.
+** *Alternate was:* `PESD5V0L2UU` (LCSC `C28646364`, Tech Public, SOT-323) — pin-compatible low-capacitance (~0.35 pF) ESD protection diode.
+
+== License
+
+The hardware design files (KiCad schematics, PCB layouts, Gerbers, and BOM) in this repository are licensed under the *CERN Open Hardware Licence Version 2 - Weakly Reciprocal (CERN-OHL-W-2.0)*.
+
+* *Commercial Use:* You are free to manufacture, modify, and sell this board, or integrate it into larger commercial products.
+* *Share-Alike:* If you modify this board design and distribute it, you must publish the source files for your modifications under CERN-OHL-W-2.0.
+
+See the link:LICENSE[LICENSE] file for the full license text, or visit https://cern.ch[cern.ch/cern-ohl] for more details.
+
+Copyright (c) 2026 mpb27
